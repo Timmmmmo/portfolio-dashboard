@@ -1,5 +1,132 @@
 {
-  "update_time": "2026-11-28 02:44",
-  "days": 0,
-  "data": {}
+  "update_time": "2026-11-30 16:51",
+  "days": 7,
+  "data": {
+    "2026-09-07": {
+      "stocks": [
+        {
+          "code": "sz000892",
+          "name": "ST欢瑞",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 12.48
+        }
+      ],
+      "count": 1,
+      "max_streak": 2
+    },
+    "2026-10-12": {
+      "stocks": [
+        {
+          "code": "sh603232",
+          "name": "格尔软件",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 9.95
+        }
+      ],
+      "count": 1,
+      "max_streak": 2
+    },
+    "2026-10-23": {
+      "stocks": [
+        {
+          "code": "sh603728",
+          "name": "鸣志电器",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 12.17
+        }
+      ],
+      "count": 1,
+      "max_streak": 2
+    },
+    "2026-11-09": {
+      "stocks": [
+        {
+          "code": "sh600371",
+          "name": "万向德农",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 9.93
+        }
+      ],
+      "count": 1,
+      "max_streak": 2
+    },
+    "2026-11-23": {
+      "stocks": [
+        {
+          "code": "sh600715",
+          "name": "文投控股",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 15.38
+        },
+        {
+          "code": "sh605018",
+          "name": "长华集团",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 12.56
+        },
+        {
+          "code": "sh603466",
+          "name": "风语筑",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 11.68
+        }
+      ],
+      "count": 3,
+      "max_streak": 2
+    },
+    "2026-11-24": {
+      "stocks": [
+        {
+          "code": "sh600715",
+          "name": "文投控股",
+          "streak": 3,
+          "sector": "主板",
+          "chg": 12.14
+        },
+        {
+          "code": "sh603030",
+          "name": "全筑股份",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 11.27
+        }
+      ],
+      "count": 2,
+      "max_streak": 3
+    },
+    "2026-11-30": {
+      "stocks": [
+        {
+          "code": "sz002164",
+          "name": "宁波东力",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 10.39
+        },
+        {
+          "code": "sz001393",
+          "name": "维通利",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 10.01
+        },
+        {
+          "code": "sz002931",
+          "name": "锋龙股份",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 14.02
+        }
+      ],
+      "count": 3,
+      "max_streak": 2
+    }
+  }
 }
