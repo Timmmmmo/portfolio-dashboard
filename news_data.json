@@ -1,6 +1,18 @@
 {
-  "update_time": "2026-12-02 00:22",
+  "update_time": "2026-12-02 00:57",
   "news": [
+    {
+      "time": "96144145",
+      "title": "Apollo首席经济学家称美联储12月加息将是“大错” 通胀已经见顶",
+      "content": "Apollo首席经济学家称美联储12月加息将是“大错” 通胀已经见顶",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkascna9970250.shtml"
+    },
+    {
+      "time": "96143837",
+      "title": "美国10年期国债收益率升破5% 风险资产反弹叠加油价上涨",
+      "content": "美国10年期国债收益率升破5% 风险资产反弹叠加油价上涨",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkascmx2877577.shtml"
+    },
     {
       "time": "96138976",
       "title": "美国制造业保持扩张势头 新订单和招聘增长提供支撑",
@@ -108,18 +120,6 @@
       "title": "Anthropic：后量子密码标准存在理论漏洞，但暂无即时风险",
       "content": "Anthropic：后量子密码标准存在理论漏洞，但暂无即时风险",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkarxcw7357330.shtml"
-    },
-    {
-      "time": "96132174",
-      "title": "亚马逊将关闭印度Kindle电子书商店",
-      "content": "亚马逊将关闭印度Kindle电子书商店",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkarxcw2905915.shtml"
-    },
-    {
-      "time": "96132123",
-      "title": "688246，被证监会立案！",
-      "content": "688246，被证监会立案！",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-01/doc-inkarxcz2904807.shtml"
     }
   ],
   "analysis": [
