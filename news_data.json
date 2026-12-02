@@ -1,11 +1,29 @@
 {
-  "update_time": "2026-12-03 05:47",
+  "update_time": "2026-12-03 06:19",
   "news": [
+    {
+      "time": "96249658",
+      "title": "12月3日外盘头条：卢特尼克改期出席英伟达听证 黄仁勋意外现身英伟达GTC大会 花旗预计美联储将连续两次加息",
+      "content": "12月3日外盘头条：卢特尼克改期出席英伟达听证 黄仁勋意外现身英伟达GTC大会 花旗预计美联储将连续两次加息",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkauxhs9115519.shtml"
+    },
+    {
+      "time": "96248908",
+      "title": "三季度营收超预期且业绩指引强劲，Snowflake股价大涨10%",
+      "content": "三季度营收超预期且业绩指引强劲，Snowflake股价大涨10%",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkauxhv0589640.shtml"
+    },
     {
       "time": "96247934",
       "title": "Databricks据悉洽谈新一轮融资 寻求2320亿美元的投前估值",
       "content": "Databricks据悉洽谈新一轮融资 寻求2320亿美元的投前估值",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkauxhn6506529.shtml"
+    },
+    {
+      "time": "96247923",
+      "title": "伊朗外交部：伊朗有权反击美国海上封锁",
+      "content": "伊朗外交部：伊朗有权反击美国海上封锁",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkauxhv0597996.shtml"
     },
     {
       "time": "96247744",
@@ -24,6 +42,18 @@
       "title": "亚马逊整治AI生成自费图书 波及依托Stripe服务的多家初创企业",
       "content": "亚马逊整治AI生成自费图书 波及依托Stripe服务的多家初创企业",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkauxhn6501076.shtml"
+    },
+    {
+      "time": "96246937",
+      "title": "叙利亚驻土耳其大使馆关闭14年后重新开放",
+      "content": "叙利亚驻土耳其大使馆关闭14年后重新开放",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-03/doc-inkauxhs9092952.shtml"
+    },
+    {
+      "time": "96246857",
+      "title": "消息人士：以情报部门长官反对由以方单独打击伊朗",
+      "content": "消息人士：以情报部门长官反对由以方单独打击伊朗",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-03/doc-inkauxhr2316454.shtml"
     },
     {
       "time": "96246700",
@@ -90,36 +120,6 @@
       "title": "纽约汇市：日元徘徊于160关口上方 英镑触及19个月低点",
       "content": "纽约汇市：日元徘徊于160关口上方 英镑触及19个月低点",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkausyt2398899.shtml"
-    },
-    {
-      "time": "96240252",
-      "title": "特朗普敦促国会批准1.5万亿美元军费预算申请",
-      "content": "特朗普敦促国会批准1.5万亿美元军费预算申请",
-      "url": "https://finance.sina.com.cn/7x24/2026-12-03/doc-inkausyt2392173.shtml"
-    },
-    {
-      "time": "96239499",
-      "title": "Meta接近与谷歌和黑石支持的算力公司达成AI芯片租赁协议",
-      "content": "Meta接近与谷歌和黑石支持的算力公司达成AI芯片租赁协议",
-      "url": "https://finance.sina.com.cn/7x24/2026-12-03/doc-inkausyt2387801.shtml"
-    },
-    {
-      "time": "96237793",
-      "title": "特朗普与黄仁勋考虑周五在凤凰城共同露面",
-      "content": "特朗普与黄仁勋考虑周五在凤凰城共同露面",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkausyu9154336.shtml"
-    },
-    {
-      "time": "96235378",
-      "title": "美国财政部明年料发行万亿美元短期国库券 华尔街警告融资成本恐攀升",
-      "content": "美国财政部明年料发行万亿美元短期国库券 华尔街警告融资成本恐攀升",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkausyu9137662.shtml"
-    },
-    {
-      "time": "96232928",
-      "title": "城堡和Millennium等对冲基金11月逆市上涨 AI交易平仓引发市场震荡",
-      "content": "城堡和Millennium等对冲基金11月逆市上涨 AI交易平仓引发市场震荡",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkaunsw9248996.shtml"
     }
   ],
   "analysis": [
@@ -130,6 +130,10 @@
     {
       "topic": "AI应用",
       "comment": "科技主线持续催化"
+    },
+    {
+      "topic": "地缘政治",
+      "comment": "关注潜在风险"
     },
     {
       "topic": "资金面",
