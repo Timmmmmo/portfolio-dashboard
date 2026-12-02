@@ -1,7 +1,145 @@
 {
-  "update_time": "2026-12-02 14:39",
-  "news": [],
-  "analysis": [],
-  "total": 0,
-  "status": "no_data"
+  "update_time": "2026-12-03 05:47",
+  "news": [
+    {
+      "time": "96247934",
+      "title": "Databricks据悉洽谈新一轮融资 寻求2320亿美元的投前估值",
+      "content": "Databricks据悉洽谈新一轮融资 寻求2320亿美元的投前估值",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkauxhn6506529.shtml"
+    },
+    {
+      "time": "96247744",
+      "title": "美国资深民主党参议员质疑英伟达调整营收披露方式",
+      "content": "美国资深民主党参议员质疑英伟达调整营收披露方式",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkauxhr2317722.shtml"
+    },
+    {
+      "time": "96247447",
+      "title": "12月3日收盘：道指七连涨 科技股走弱纳指收跌 Anthropic再创收盘新高 市场聚焦非农就业报告",
+      "content": "12月3日收盘：道指七连涨 科技股走弱纳指收跌 Anthropic再创收盘新高 市场聚焦非农就业报告",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkauxhn6501080.shtml"
+    },
+    {
+      "time": "96247446",
+      "title": "亚马逊整治AI生成自费图书 波及依托Stripe服务的多家初创企业",
+      "content": "亚马逊整治AI生成自费图书 波及依托Stripe服务的多家初创企业",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkauxhn6501076.shtml"
+    },
+    {
+      "time": "96246700",
+      "title": "美国家安全局敦促立刻转向新型加密",
+      "content": "美国家安全局敦促立刻转向新型加密",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-03/doc-inkauxhr2306034.shtml"
+    },
+    {
+      "time": "96246463",
+      "title": "苹果折叠屏手机裂屏问题持续 维修零件据悉供应短缺",
+      "content": "苹果折叠屏手机裂屏问题持续 维修零件据悉供应短缺",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkauxhv0570467.shtml"
+    },
+    {
+      "time": "96245632",
+      "title": "原油：油价震荡收高 中东袭击风险盖过供应过剩担忧",
+      "content": "原油：油价震荡收高 中东袭击风险盖过供应过剩担忧",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkauxhr2296130.shtml"
+    },
+    {
+      "time": "96242963",
+      "title": "赴国会作证一度成疑 卢特尼克就英伟达问题接受问询日期最终敲定",
+      "content": "赴国会作证一度成疑 卢特尼克就英伟达问题接受问询日期最终敲定",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkausyt2408240.shtml"
+    },
+    {
+      "time": "96242683",
+      "title": "美国司法部长称未就潜在的非法芯片销售问题调查英伟达",
+      "content": "美国司法部长称未就潜在的非法芯片销售问题调查英伟达",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkausyx0680270.shtml"
+    },
+    {
+      "time": "96242543",
+      "title": "以色列Eisenkot：内塔尼亚胡无意组建联合政府",
+      "content": "以色列Eisenkot：内塔尼亚胡无意组建联合政府",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkausyq6604220.shtml"
+    },
+    {
+      "time": "96242503",
+      "title": "CoreWeave的43亿美元贷款获超额认购 提前截止认购",
+      "content": "CoreWeave的43亿美元贷款获超额认购 提前截止认购",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkausyq6604008.shtml"
+    },
+    {
+      "time": "96242361",
+      "title": "特朗普敦促国会批准1.5万亿美元军费",
+      "content": "特朗普敦促国会批准1.5万亿美元军费",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkausyu9181352.shtml"
+    },
+    {
+      "time": "96242325",
+      "title": "Meta据悉接近与谷歌和黑石支持的算力公司达成AI芯片租赁协议",
+      "content": "Meta据悉接近与谷歌和黑石支持的算力公司达成AI芯片租赁协议",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkausyq6603121.shtml"
+    },
+    {
+      "time": "96241514",
+      "title": "欧洲股市五连涨 英国富时100指数收盘创历史新高",
+      "content": "欧洲股市五连涨 英国富时100指数收盘创历史新高",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkausyx0674723.shtml"
+    },
+    {
+      "time": "96241340",
+      "title": "纽约汇市：日元徘徊于160关口上方 英镑触及19个月低点",
+      "content": "纽约汇市：日元徘徊于160关口上方 英镑触及19个月低点",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkausyt2398899.shtml"
+    },
+    {
+      "time": "96240252",
+      "title": "特朗普敦促国会批准1.5万亿美元军费预算申请",
+      "content": "特朗普敦促国会批准1.5万亿美元军费预算申请",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-03/doc-inkausyt2392173.shtml"
+    },
+    {
+      "time": "96239499",
+      "title": "Meta接近与谷歌和黑石支持的算力公司达成AI芯片租赁协议",
+      "content": "Meta接近与谷歌和黑石支持的算力公司达成AI芯片租赁协议",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-03/doc-inkausyt2387801.shtml"
+    },
+    {
+      "time": "96237793",
+      "title": "特朗普与黄仁勋考虑周五在凤凰城共同露面",
+      "content": "特朗普与黄仁勋考虑周五在凤凰城共同露面",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkausyu9154336.shtml"
+    },
+    {
+      "time": "96235378",
+      "title": "美国财政部明年料发行万亿美元短期国库券 华尔街警告融资成本恐攀升",
+      "content": "美国财政部明年料发行万亿美元短期国库券 华尔街警告融资成本恐攀升",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkausyu9137662.shtml"
+    },
+    {
+      "time": "96232928",
+      "title": "城堡和Millennium等对冲基金11月逆市上涨 AI交易平仓引发市场震荡",
+      "content": "城堡和Millennium等对冲基金11月逆市上涨 AI交易平仓引发市场震荡",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkaunsw9248996.shtml"
+    }
+  ],
+  "analysis": [
+    {
+      "topic": "半导体/AI",
+      "comment": "产业链催化，利好国产替代"
+    },
+    {
+      "topic": "AI应用",
+      "comment": "科技主线持续催化"
+    },
+    {
+      "topic": "资金面",
+      "comment": "市场情绪指标"
+    },
+    {
+      "topic": "金融/券商",
+      "comment": "权重股表现"
+    }
+  ],
+  "total": 20,
+  "status": "ok"
 }
