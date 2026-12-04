@@ -1,119 +1,107 @@
 {
-  "update_time": "2026-12-03 19:03",
-  "days": 9,
+  "update_time": "2026-12-04 09:17",
+  "days": 7,
   "data": {
-    "2026-08-31": {
+    "2026-09-22": {
       "stocks": [
         {
-          "code": "sz003005",
-          "name": "竞业达",
+          "code": "sh600503",
+          "name": "华丽家族",
           "streak": 2,
           "sector": "主板",
-          "chg": 9.98
+          "chg": 13.62
         }
       ],
       "count": 1,
       "max_streak": 2
     },
-    "2026-09-01": {
+    "2026-09-23": {
       "stocks": [
         {
-          "code": "sz002942",
-          "name": "新农股份",
-          "streak": 2,
-          "sector": "主板",
-          "chg": 11.57
-        }
-      ],
-      "count": 1,
-      "max_streak": 2
-    },
-    "2026-09-18": {
-      "stocks": [
-        {
-          "code": "sh601091",
-          "name": "沈鼓集团",
-          "streak": 2,
-          "sector": "主板",
-          "chg": 285.9
-        }
-      ],
-      "count": 1,
-      "max_streak": 2
-    },
-    "2026-09-21": {
-      "stocks": [
-        {
-          "code": "sh601091",
-          "name": "沈鼓集团",
+          "code": "sh600503",
+          "name": "华丽家族",
           "streak": 3,
           "sector": "主板",
-          "chg": 25.77
+          "chg": 10.11
         }
       ],
       "count": 1,
       "max_streak": 3
     },
-    "2026-10-12": {
+    "2026-09-24": {
       "stocks": [
         {
-          "code": "sh603232",
-          "name": "格尔软件",
+          "code": "sh600802",
+          "name": "福建水泥",
           "streak": 2,
           "sector": "主板",
-          "chg": 9.95
+          "chg": 14.14
         }
       ],
       "count": 1,
       "max_streak": 2
     },
-    "2026-10-14": {
+    "2026-11-09": {
       "stocks": [
         {
-          "code": "sh600847",
-          "name": "万里股份",
+          "code": "sh600371",
+          "name": "万向德农",
           "streak": 2,
           "sector": "主板",
-          "chg": 9.98
+          "chg": 9.93
         }
       ],
       "count": 1,
       "max_streak": 2
     },
-    "2026-10-19": {
+    "2026-11-23": {
       "stocks": [
         {
-          "code": "sz000530",
-          "name": "冰山冷热",
+          "code": "sh600327",
+          "name": "大东方",
           "streak": 2,
           "sector": "主板",
-          "chg": 11.27
+          "chg": 12.5
+        },
+        {
+          "code": "sh600715",
+          "name": "文投控股",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 15.38
         }
       ],
-      "count": 1,
+      "count": 2,
       "max_streak": 2
     },
-    "2026-11-19": {
+    "2026-11-24": {
       "stocks": [
         {
-          "code": "sz002146",
-          "name": "荣盛发展",
+          "code": "sh600715",
+          "name": "文投控股",
+          "streak": 3,
+          "sector": "主板",
+          "chg": 12.14
+        },
+        {
+          "code": "sh600261",
+          "name": "阳光照明",
           "streak": 2,
           "sector": "主板",
-          "chg": 13.33
+          "chg": 12.27
         }
       ],
-      "count": 1,
-      "max_streak": 2
+      "count": 2,
+      "max_streak": 3
     },
     "2026-12-02": {
       "stocks": [
         {
-          "code": "sz000525",
-          "name": "红太阳",
+          "code": "sh600130",
+          "name": "波导股份",
           "streak": 2,
           "sector": "主板",
-          "chg": 10.45
+          "chg": 11.79
         }
       ],
       "count": 1,

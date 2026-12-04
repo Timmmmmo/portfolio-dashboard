@@ -1,37 +1,37 @@
 {
-  "update_time": "2026-12-03 19:02:11",
+  "update_time": "2026-12-04 09:16:34",
   "market": {
-    "score": 37.6,
-    "regime": "defense",
-    "regime_cn": "防守",
-    "regime_note": "减仓弱势票，等待企稳",
-    "avg_chg": -0.55,
+    "score": 42.0,
+    "regime": "swing",
+    "regime_cn": "震荡",
+    "regime_note": "高抛低吸，控制仓位",
+    "avg_chg": 0.0,
     "risk": "high",
     "risk_cn": "高风险",
     "indices": [
       {
         "code": "sh000001",
         "name": "上证指数",
-        "price": 3664.02,
-        "chg": -0.1
+        "price": 3664.0,
+        "chg": -0.0
       },
       {
         "code": "sz399001",
         "name": "深证成指",
         "price": 11035.2,
-        "chg": -0.25
+        "chg": 0.0
       },
       {
         "code": "sz399006",
         "name": "创业板指",
         "price": 2464.51,
-        "chg": -0.8
+        "chg": 0.0
       },
       {
         "code": "sh000688",
         "name": "科创50",
-        "price": 1383.2,
-        "chg": -1.04
+        "price": 1383.18,
+        "chg": -0.0
       }
     ]
   },
@@ -44,15 +44,15 @@
       "cost": 30.27,
       "shares": 0,
       "signal": {
-        "action": "reduce",
-        "action_cn": "减仓",
-        "stop": 19.08,
+        "action": "stop",
+        "action_cn": "止损",
+        "stop": 28.15,
         "target": 34.81,
-        "pos_pct": 30,
-        "reason": "浮亏 -31.1%，减仓或设好止损",
-        "pnl": -31.05,
-        "price": 20.87,
-        "chg": 7.86
+        "pos_pct": 0,
+        "reason": "跌破止损位 28.15，无条件离场",
+        "pnl": -33.56,
+        "price": 20.11,
+        "chg": -3.64
       }
     },
     {
@@ -63,15 +63,15 @@
       "cost": 68.15,
       "shares": 0,
       "signal": {
-        "action": "reduce",
-        "action_cn": "减仓",
-        "stop": 49.69,
+        "action": "stop",
+        "action_cn": "止损",
+        "stop": 63.38,
         "target": 78.37,
-        "pos_pct": 30,
-        "reason": "浮亏 -24.8%，减仓或设好止损",
-        "pnl": -24.77,
-        "price": 51.27,
-        "chg": -0.5
+        "pos_pct": 0,
+        "reason": "跌破止损位 63.38，无条件离场",
+        "pnl": -25.05,
+        "price": 51.08,
+        "chg": -0.37
       }
     },
     {
@@ -82,15 +82,15 @@
       "cost": 90.74,
       "shares": 0,
       "signal": {
-        "action": "reduce",
-        "action_cn": "减仓",
-        "stop": 71.08,
+        "action": "stop",
+        "action_cn": "止损",
+        "stop": 84.39,
         "target": 104.35,
-        "pos_pct": 30,
-        "reason": "浮亏 -18.9%，减仓或设好止损",
+        "pos_pct": 0,
+        "reason": "跌破止损位 84.39，无条件离场",
         "pnl": -18.92,
         "price": 73.57,
-        "chg": -0.38
+        "chg": 0.0
       }
     },
     {
@@ -101,15 +101,15 @@
       "cost": 46.75,
       "shares": 0,
       "signal": {
-        "action": "reduce",
-        "action_cn": "减仓",
-        "stop": 26.86,
+        "action": "stop",
+        "action_cn": "止损",
+        "stop": 43.48,
         "target": 53.76,
-        "pos_pct": 30,
-        "reason": "浮亏 -40.8%，减仓或设好止损",
-        "pnl": -40.83,
-        "price": 27.66,
-        "chg": -0.5
+        "pos_pct": 0,
+        "reason": "跌破止损位 43.48，无条件离场",
+        "pnl": -40.79,
+        "price": 27.68,
+        "chg": 0.07
       }
     },
     {
@@ -120,15 +120,15 @@
       "cost": 58.68,
       "shares": 0,
       "signal": {
-        "action": "reduce",
-        "action_cn": "减仓",
-        "stop": 51.94,
+        "action": "stop",
+        "action_cn": "止损",
+        "stop": 54.57,
         "target": 67.48,
-        "pos_pct": 30,
-        "reason": "浮亏 -9.3%，减仓或设好止损",
-        "pnl": -9.25,
-        "price": 53.25,
-        "chg": -1.57
+        "pos_pct": 0,
+        "reason": "跌破止损位 54.57，无条件离场",
+        "pnl": -8.23,
+        "price": 53.85,
+        "chg": 1.13
       }
     },
     {
@@ -139,15 +139,15 @@
       "cost": 6.63,
       "shares": 0,
       "signal": {
-        "action": "reduce",
-        "action_cn": "减仓",
-        "stop": 3.59,
+        "action": "stop",
+        "action_cn": "止损",
+        "stop": 6.17,
         "target": 7.62,
-        "pos_pct": 30,
-        "reason": "浮亏 -43.9%，减仓或设好止损",
+        "pos_pct": 0,
+        "reason": "跌破止损位 6.17，无条件离场",
         "pnl": -43.89,
         "price": 3.72,
-        "chg": 1.09
+        "chg": 0.0
       }
     },
     {
@@ -158,15 +158,15 @@
       "cost": 69.83,
       "shares": 0,
       "signal": {
-        "action": "reduce",
-        "action_cn": "减仓",
-        "stop": 11.92,
+        "action": "stop",
+        "action_cn": "止损",
+        "stop": 64.94,
         "target": 80.3,
-        "pos_pct": 30,
-        "reason": "浮亏 -82.0%，减仓或设好止损",
-        "pnl": -82.01,
-        "price": 12.56,
-        "chg": 3.04
+        "pos_pct": 0,
+        "reason": "跌破止损位 64.94，无条件离场",
+        "pnl": -82.79,
+        "price": 12.02,
+        "chg": -4.3
       }
     },
     {
@@ -177,15 +177,15 @@
       "cost": 53.22,
       "shares": 0,
       "signal": {
-        "action": "hold",
-        "action_cn": "持有",
-        "stop": 46.26,
+        "action": "stop",
+        "action_cn": "止损",
+        "stop": 49.49,
         "target": 61.2,
-        "pos_pct": 80,
-        "reason": "强势拉升 +6.0%，持有待涨，上移止损",
-        "pnl": -6.24,
-        "price": 49.9,
-        "chg": 5.99
+        "pos_pct": 0,
+        "reason": "跌破止损位 49.49，无条件离场",
+        "pnl": -7.87,
+        "price": 49.03,
+        "chg": -1.74
       }
     },
     {
@@ -215,77 +215,75 @@
       "cost": 18.75,
       "shares": 0,
       "signal": {
-        "action": "reduce",
-        "action_cn": "减仓",
-        "stop": 9.78,
+        "action": "stop",
+        "action_cn": "止损",
+        "stop": 17.44,
         "target": 21.56,
-        "pos_pct": 30,
-        "reason": "浮亏 -45.8%，减仓或设好止损",
-        "pnl": -45.76,
-        "price": 10.17,
-        "chg": 1.7
+        "pos_pct": 0,
+        "reason": "跌破止损位 17.44，无条件离场",
+        "pnl": -45.6,
+        "price": 10.2,
+        "chg": 0.29
       }
     }
   ],
   "playbook": [
-    "【防守】仓位降至 3 成以下，只留核心持仓",
-    "跌破止损的票坚决离场，不抱幻想",
-    "⚠️ 触及止损：曙光数创，执行离场纪律",
-    "🔻 建议减仓：金宏气体、华大智造、比亚迪、深科技",
-    "🔺 走势健康可持有/加仓：南大光电",
-    "大盘温度 37.6 分 · 平均涨跌 -0.55% · 严格执行止损纪律"
+    "【震荡】仓位 4-5 成，高抛低吸，不追高",
+    "冲高兑现、急跌接筹，单日振幅大时减仓过夜风险",
+    "⚠️ 触及止损：金宏气体、华大智造、比亚迪、深科技、中芯国际、抚顺特钢、华钰矿业、南大光电、曙光数创、西藏珠峰，执行离场纪律",
+    "大盘温度 42.0 分 · 平均涨跌 +0.00% · 严格执行止损纪律"
   ],
   "intel_feed": [],
   "sectors": [
     {
-      "name": "基础化工",
-      "value": 20.28,
-      "chg": 2.36
+      "name": "综合Ⅲ",
+      "value": 0,
+      "chg": 0.35
     },
     {
-      "name": "化学制品",
-      "value": 17.41,
-      "chg": 3.1
+      "name": "稀土",
+      "value": 0,
+      "chg": -0.54
     },
     {
-      "name": "电子化学品Ⅲ",
-      "value": 13.57,
-      "chg": 2.49
+      "name": "钨",
+      "value": 0,
+      "chg": 3.84
     },
     {
-      "name": "电子化学品Ⅱ",
-      "value": 13.57,
-      "chg": 2.49
+      "name": "其他小金属",
+      "value": 0,
+      "chg": 1.07
     },
     {
-      "name": "有色金属",
-      "value": 9.64,
-      "chg": 0.64
+      "name": "钼",
+      "value": 0,
+      "chg": 0.96
     },
     {
-      "name": "贵金属",
-      "value": 8.36,
-      "chg": 2.93
+      "name": "镍",
+      "value": 0,
+      "chg": 0.73
     },
     {
-      "name": "氟化工",
-      "value": 7.91,
-      "chg": 6.68
+      "name": "锂",
+      "value": 0,
+      "chg": 0.03
     },
     {
-      "name": "化学原料",
-      "value": 5.91,
-      "chg": 3.46
+      "name": "钴",
+      "value": 0,
+      "chg": -0.72
     },
     {
-      "name": "金属制品",
-      "value": 5.73,
-      "chg": 0.0
+      "name": "其他金属新材料",
+      "value": 0,
+      "chg": -0.34
     },
     {
-      "name": "其他化学制品",
-      "value": 5.45,
-      "chg": 3.1
+      "name": "磁性材料",
+      "value": 0,
+      "chg": -0.4
     }
   ]
 }

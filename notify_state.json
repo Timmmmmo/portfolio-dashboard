@@ -1,14 +1,15 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "pushed": [
   "bj872808:stop",
-  "sh600338:reduce",
-  "sh600399:reduce",
-  "sh601020:reduce",
-  "sh688106:reduce",
-  "sh688114:reduce",
-  "sz000021:reduce",
-  "sz002594:reduce",
-  "sz300346:reduce"
+  "hk00981:stop",
+  "sh600338:stop",
+  "sh600399:stop",
+  "sh601020:stop",
+  "sh688106:stop",
+  "sh688114:stop",
+  "sz000021:stop",
+  "sz002594:stop",
+  "sz300346:stop"
  ]
 }
