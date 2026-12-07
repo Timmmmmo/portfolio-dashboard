@@ -1,7 +1,59 @@
 {
-  "update_time": "2026-12-05 01:47",
-  "days": 8,
+  "update_time": "2026-12-07 16:44",
+  "days": 10,
   "data": {
+    "2026-08-31": {
+      "stocks": [
+        {
+          "code": "sz003005",
+          "name": "竞业达",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 9.98
+        }
+      ],
+      "count": 1,
+      "max_streak": 2
+    },
+    "2026-09-08": {
+      "stocks": [
+        {
+          "code": "sz002172",
+          "name": "澳洋健康",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 9.94
+        }
+      ],
+      "count": 1,
+      "max_streak": 2
+    },
+    "2026-09-21": {
+      "stocks": [
+        {
+          "code": "sz002285",
+          "name": "世联行",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 10.8
+        }
+      ],
+      "count": 1,
+      "max_streak": 2
+    },
+    "2026-09-24": {
+      "stocks": [
+        {
+          "code": "sh600802",
+          "name": "福建水泥",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 14.14
+        }
+      ],
+      "count": 1,
+      "max_streak": 2
+    },
     "2026-10-12": {
       "stocks": [
         {
@@ -10,6 +62,32 @@
           "streak": 2,
           "sector": "主板",
           "chg": 9.95
+        }
+      ],
+      "count": 1,
+      "max_streak": 2
+    },
+    "2026-10-15": {
+      "stocks": [
+        {
+          "code": "sh601811",
+          "name": "新华文轩",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 12.63
+        }
+      ],
+      "count": 1,
+      "max_streak": 2
+    },
+    "2026-10-27": {
+      "stocks": [
+        {
+          "code": "sz001318",
+          "name": "阳光乳业",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 12.04
         }
       ],
       "count": 1,
@@ -28,86 +106,27 @@
       "count": 1,
       "max_streak": 2
     },
-    "2026-11-10": {
+    "2026-11-19": {
       "stocks": [
         {
-          "code": "sh603706",
-          "name": "东方环宇",
+          "code": "sz002146",
+          "name": "荣盛发展",
           "streak": 2,
           "sector": "主板",
-          "chg": 11.05
+          "chg": 13.33
         }
       ],
       "count": 1,
       "max_streak": 2
     },
-    "2026-11-11": {
+    "2026-12-02": {
       "stocks": [
         {
-          "code": "sh603706",
-          "name": "东方环宇",
-          "streak": 3,
-          "sector": "主板",
-          "chg": 9.95
-        }
-      ],
-      "count": 1,
-      "max_streak": 3
-    },
-    "2026-11-12": {
-      "stocks": [
-        {
-          "code": "sh603706",
-          "name": "东方环宇",
-          "streak": 4,
-          "sector": "主板",
-          "chg": 11.96
-        }
-      ],
-      "count": 1,
-      "max_streak": 4
-    },
-    "2026-11-23": {
-      "stocks": [
-        {
-          "code": "sh605018",
-          "name": "长华集团",
+          "code": "sh600130",
+          "name": "波导股份",
           "streak": 2,
           "sector": "主板",
-          "chg": 12.56
-        }
-      ],
-      "count": 1,
-      "max_streak": 2
-    },
-    "2026-11-24": {
-      "stocks": [
-        {
-          "code": "sh605255",
-          "name": "天普股份",
-          "streak": 2,
-          "sector": "主板",
-          "chg": 13.11
-        },
-        {
-          "code": "sh600261",
-          "name": "阳光照明",
-          "streak": 2,
-          "sector": "主板",
-          "chg": 12.27
-        }
-      ],
-      "count": 2,
-      "max_streak": 2
-    },
-    "2026-11-30": {
-      "stocks": [
-        {
-          "code": "sz002164",
-          "name": "宁波东力",
-          "streak": 2,
-          "sector": "主板",
-          "chg": 10.39
+          "chg": 11.79
         }
       ],
       "count": 1,
