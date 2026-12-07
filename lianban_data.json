@@ -1,20 +1,7 @@
 {
-  "update_time": "2026-12-07 17:26",
-  "days": 10,
+  "update_time": "2026-12-08 06:35",
+  "days": 9,
   "data": {
-    "2026-08-31": {
-      "stocks": [
-        {
-          "code": "sz003005",
-          "name": "竞业达",
-          "streak": 2,
-          "sector": "主板",
-          "chg": 9.98
-        }
-      ],
-      "count": 1,
-      "max_streak": 2
-    },
     "2026-09-08": {
       "stocks": [
         {
