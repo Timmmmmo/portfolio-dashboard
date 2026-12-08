@@ -1,132 +1,128 @@
 {
-  "update_time": "2026-12-08 19:37",
+  "update_time": "2026-12-09 05:14",
   "news": [
     {
-      "time": "96728922",
-      "title": "8天4板，华立股份公告提醒",
-      "content": "8天4板，华立股份公告提醒",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-08/doc-inkcmquc6661986.shtml"
+      "time": "96760728",
+      "title": "Anthropic加强AI安全防护 禁止利用Claude破解加密技术",
+      "content": "Anthropic加强AI安全防护 禁止利用Claude破解加密技术",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnmxt6425595.shtml"
     },
     {
-      "time": "96728582",
-      "title": "美国银行策略师：市场开始察觉AI投资热潮可能接近顶峰",
-      "content": "美国银行策略师：市场开始察觉AI投资热潮可能接近顶峰",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmqtk6016081.shtml"
+      "time": "96760539",
+      "title": "纽约汇市：美元指数微升 投资者等待美联储决策及美国通胀数据",
+      "content": "纽约汇市：美元指数微升 投资者等待美联储决策及美国通胀数据",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnmxt6424436.shtml"
     },
     {
-      "time": "96728481",
-      "title": "十年首亏，股价异动……“西北酒王”金徽酒董事长连答投资者九问",
-      "content": "十年首亏，股价异动……“西北酒王”金徽酒董事长连答投资者九问",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-08/doc-inkcmquc6657844.shtml"
+      "time": "96759934",
+      "title": "万斯据悉拟在G20峰会前发表演讲 面向企业界阐述经济愿景",
+      "content": "万斯据悉拟在G20峰会前发表演讲 面向企业界阐述经济愿景",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnmwy5753329.shtml"
     },
     {
-      "time": "96727277",
-      "title": "国晟科技，明起实施其他风险警示！",
-      "content": "国晟科技，明起实施其他风险警示！",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-08/doc-inkcmqtk6003573.shtml"
+      "time": "96757122",
+      "title": "特朗普将在佛罗里达停留23天，创下其总统任期在该州最长连续驻留纪录",
+      "content": "特朗普将在佛罗里达停留23天，创下其总统任期在该州最长连续驻留纪录",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-09/doc-inkcnfqx2917463.shtml"
     },
     {
-      "time": "96726577",
-      "title": "张国清主持市委常委会会议研究部署全面从严治党、做好岁末年初工作等，会前瞻仰了中共一大会址",
-      "content": "张国清主持市委常委会会议研究部署全面从严治党、做好岁末年初工作等，会前瞻仰了中共一大会址",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkcmqtn2782515.shtml"
+      "time": "96756280",
+      "title": "欧洲债市：欧洲国债上涨 交易员下调欧洲央行加息押注",
+      "content": "欧洲债市：欧洲国债上涨 交易员下调欧洲央行加息押注",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnfra5865128.shtml"
     },
     {
-      "time": "96726180",
-      "title": "估值难题在最后一刻葬送特斯拉与SpaceX合并交易",
-      "content": "估值难题在最后一刻葬送特斯拉与SpaceX合并交易",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmkmi3125359.shtml"
+      "time": "96756243",
+      "title": "美国众议院共和党公布临时拨款方案 未纳入民主党要求的伊朗战争限制",
+      "content": "美国众议院共和党公布临时拨款方案 未纳入民主党要求的伊朗战争限制",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnfra5864712.shtml"
     },
     {
-      "time": "96725778",
-      "title": "伊朗战事推动 “影子油轮” 转向正规运营",
-      "content": "伊朗战事推动 “影子油轮” 转向正规运营",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmknf6738545.shtml"
+      "time": "96756211",
+      "title": "美国10年期国债拍卖需求强劲 投标倍数高于近期均值",
+      "content": "美国10年期国债拍卖需求强劲 投标倍数高于近期均值",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnfre2641591.shtml"
     },
     {
-      "time": "96725744",
-      "title": "瑞银美国路演见闻：华尔街普遍看空2027年油价，但仍在寻找能源板块的结构性机会",
-      "content": "瑞银美国路演见闻：华尔街普遍看空2027年油价，但仍在寻找能源板块的结构性机会",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmkmq2888885.shtml"
+      "time": "96753618",
+      "title": "Anthropic将禁止利用Claude研究破解加密技术的新方法",
+      "content": "Anthropic将禁止利用Claude研究破解加密技术的新方法",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnfra5850193.shtml"
     },
     {
-      "time": "96725549",
-      "title": "习近平会见波兰总理图斯克",
-      "content": "习近平会见波兰总理图斯克",
-      "url": "https://finance.sina.com.cn/china/2026-12-08/doc-inkcmkmq2887675.shtml"
+      "time": "96753360",
+      "title": "花旗股价下跌 首席财务官重申股本回报率指引",
+      "content": "花旗股价下跌 首席财务官重申股本回报率指引",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnfrv6510934.shtml"
     },
     {
-      "time": "96725475",
-      "title": "AI数据中心吞噬芯片产能，汽车厂商再度为芯片短缺做好应对",
-      "content": "AI数据中心吞噬芯片产能，汽车厂商再度为芯片短缺做好应对",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmknf6735034.shtml"
+      "time": "96752821",
+      "title": "摩根大通大跌 公司称无证据表明数据泄露传闻属实",
+      "content": "摩根大通大跌 公司称无证据表明数据泄露传闻属实",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnfra5844442.shtml"
     },
     {
-      "time": "96725057",
-      "title": "最大多头撤退：摩根大通将韩国股市2027年目标点位下调42%",
-      "content": "最大多头撤退：摩根大通将韩国股市2027年目标点位下调42%",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmkmq2881264.shtml"
+      "time": "96752812",
+      "title": "欧洲股市连续第三日下跌 蒂森克虏伯股价大跌",
+      "content": "欧洲股市连续第三日下跌 蒂森克虏伯股价大跌",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnfrv6506587.shtml"
     },
     {
-      "time": "96724561",
-      "title": "白宫敦促私营企业共享网络威胁信息，电力、供水等关键基础设施行业受到重点关注",
-      "content": "白宫敦促私营企业共享网络威胁信息，电力、供水等关键基础设施行业受到重点关注",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmkmi3102880.shtml"
+      "time": "96749079",
+      "title": "亚马逊将生鲜当日达配送服务拓展至美国3000余座城市",
+      "content": "亚马逊将生鲜当日达配送服务拓展至美国3000余座城市",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcmzie5951438.shtml"
     },
     {
-      "time": "96724484",
-      "title": "8天4板牛股，603038，紧急公告！",
-      "content": "8天4板牛股，603038，紧急公告！",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-08/doc-inkcmkmq2876697.shtml"
+      "time": "96748939",
+      "title": "汽配城AutoZone自助维修业务拉动利润，同店销售额走高",
+      "content": "汽配城AutoZone自助维修业务拉动利润，同店销售额走高",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcmzix6609307.shtml"
     },
     {
-      "time": "96724229",
-      "title": "SpaceX 与特斯拉：高估值企业估值博弈的困局",
-      "content": "SpaceX 与特斯拉：高估值企业估值博弈的困局",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmkmn6093423.shtml"
+      "time": "96748506",
+      "title": "摩根大通急跌至盘中低点 大型银行股普遍下挫",
+      "content": "摩根大通急跌至盘中低点 大型银行股普遍下挫",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcmzih2723486.shtml"
     },
     {
-      "time": "96724000",
-      "title": "利好！600237，宣布大额增持计划",
-      "content": "利好！600237，宣布大额增持计划",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-08/doc-inkcmkmn6092620.shtml"
+      "time": "96747768",
+      "title": "房车市场持续承压，索尔工业下跌10.9%",
+      "content": "房车市场持续承压，索尔工业下跌10.9%",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcmzie5941870.shtml"
     },
     {
-      "time": "96723731",
-      "title": "11年合作伙伴对簿公堂！原告索赔5.28亿遭驳回，还要缴纳268万案件受理费！百亿市值药企一审胜诉",
-      "content": "11年合作伙伴对簿公堂！原告索赔5.28亿遭驳回，还要缴纳268万案件受理费！百亿市值药企一审胜诉",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-08/doc-inkcmkmn6091080.shtml"
+      "time": "96747342",
+      "title": "从巴菲特的持仓，看懂美国品牌的兴衰",
+      "content": "从巴菲特的持仓，看懂美国品牌的兴衰",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcmzie5939252.shtml"
     },
     {
-      "time": "96723524",
-      "title": "加州议员拟推出“增速管控法案” 美国国家安全局或限制密码学研究",
-      "content": "加州议员拟推出“增速管控法案” 美国国家安全局或限制密码学研究",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmkmn6084321.shtml"
+      "time": "96747048",
+      "title": "蒂森克虏伯业绩指引不及预期，股价下挫6.1%",
+      "content": "蒂森克虏伯业绩指引不及预期，股价下挫6.1%",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcmzie5937972.shtml"
     },
     {
-      "time": "96723268",
-      "title": "卡尔希请求最高法院推迟审理预测市场案件",
-      "content": "卡尔希请求最高法院推迟审理预测市场案件",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmkmq2858608.shtml"
+      "time": "96746619",
+      "title": "Kalshi联合华尔街打造体育指数，称对冲工具可用于风险管理",
+      "content": "Kalshi联合华尔街打造体育指数，称对冲工具可用于风险管理",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcmzhz2972966.shtml"
     },
     {
-      "time": "96723012",
-      "title": "人事震荡之后，白宫着手填补人工智能与网络安全政策的权力真空",
-      "content": "人事震荡之后，白宫着手填补人工智能与网络安全政策的权力真空",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmkmq2855360.shtml"
+      "time": "96746391",
+      "title": "高盛认为AI是标普500盈利的重要推手：如果AI行情持续降温，冷门标的或许是更好选择",
+      "content": "高盛认为AI是标普500盈利的重要推手：如果AI行情持续降温，冷门标的或许是更好选择",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcmzix6590212.shtml"
     },
     {
-      "time": "96722755",
-      "title": "摩根大通正与多家人工智能企业洽谈，接入个人智能代理，实现信用卡支付",
-      "content": "摩根大通正与多家人工智能企业洽谈，接入个人智能代理，实现信用卡支付",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmkmi3074726.shtml"
+      "time": "96746145",
+      "title": "法国总理拟绕过议会投票强推社保法案 政府恐面临垮台风险",
+      "content": "法国总理拟绕过议会投票强推社保法案 政府恐面临垮台风险",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcmzie5932348.shtml"
     }
   ],
   "analysis": [
-    {
-      "topic": "半导体/AI",
-      "comment": "产业链催化，利好国产替代"
-    },
     {
       "topic": "AI应用",
       "comment": "科技主线持续催化"
@@ -138,6 +134,10 @@
     {
       "topic": "金融/券商",
       "comment": "权重股表现"
+    },
+    {
+      "topic": "天气/灾害",
+      "comment": "关注受损行业"
     }
   ],
   "total": 20,
