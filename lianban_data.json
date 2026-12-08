@@ -1,6 +1,6 @@
 {
-  "update_time": "2026-12-08 19:10",
-  "days": 12,
+  "update_time": "2026-12-08 19:37",
+  "days": 13,
   "data": {
     "2026-09-04": {
       "stocks": [
@@ -103,6 +103,13 @@
           "chg": 12.5
         },
         {
+          "code": "sh600715",
+          "name": "文投控股",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 15.38
+        },
+        {
           "code": "sh603466",
           "name": "风语筑",
           "streak": 2,
@@ -110,8 +117,21 @@
           "chg": 11.68
         }
       ],
-      "count": 2,
+      "count": 3,
       "max_streak": 2
+    },
+    "2026-11-24": {
+      "stocks": [
+        {
+          "code": "sh600715",
+          "name": "文投控股",
+          "streak": 3,
+          "sector": "主板",
+          "chg": 12.14
+        }
+      ],
+      "count": 1,
+      "max_streak": 3
     },
     "2026-11-30": {
       "stocks": [

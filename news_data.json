@@ -1,11 +1,35 @@
 {
-  "update_time": "2026-12-08 19:10",
+  "update_time": "2026-12-08 19:37",
   "news": [
+    {
+      "time": "96728922",
+      "title": "8天4板，华立股份公告提醒",
+      "content": "8天4板，华立股份公告提醒",
+      "url": "https://finance.sina.com.cn/stock/s/2026-12-08/doc-inkcmquc6661986.shtml"
+    },
+    {
+      "time": "96728582",
+      "title": "美国银行策略师：市场开始察觉AI投资热潮可能接近顶峰",
+      "content": "美国银行策略师：市场开始察觉AI投资热潮可能接近顶峰",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmqtk6016081.shtml"
+    },
+    {
+      "time": "96728481",
+      "title": "十年首亏，股价异动……“西北酒王”金徽酒董事长连答投资者九问",
+      "content": "十年首亏，股价异动……“西北酒王”金徽酒董事长连答投资者九问",
+      "url": "https://finance.sina.com.cn/stock/s/2026-12-08/doc-inkcmquc6657844.shtml"
+    },
     {
       "time": "96727277",
       "title": "国晟科技，明起实施其他风险警示！",
       "content": "国晟科技，明起实施其他风险警示！",
       "url": "https://finance.sina.com.cn/stock/s/2026-12-08/doc-inkcmqtk6003573.shtml"
+    },
+    {
+      "time": "96726577",
+      "title": "张国清主持市委常委会会议研究部署全面从严治党、做好岁末年初工作等，会前瞻仰了中共一大会址",
+      "content": "张国清主持市委常委会会议研究部署全面从严治党、做好岁末年初工作等，会前瞻仰了中共一大会址",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkcmqtn2782515.shtml"
     },
     {
       "time": "96726180",
@@ -96,30 +120,6 @@
       "title": "摩根大通正与多家人工智能企业洽谈，接入个人智能代理，实现信用卡支付",
       "content": "摩根大通正与多家人工智能企业洽谈，接入个人智能代理，实现信用卡支付",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmkmi3074726.shtml"
-    },
-    {
-      "time": "96722147",
-      "title": "韩国投资者抄底比特币 \"泡菜溢价\"达年内高点",
-      "content": "韩国投资者抄底比特币 \"泡菜溢价\"达年内高点",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmkmi3065771.shtml"
-    },
-    {
-      "time": "96722038",
-      "title": "美联储12月会议前夕，美债收益率基本持平",
-      "content": "美联储12月会议前夕，美债收益率基本持平",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmkmn6065758.shtml"
-    },
-    {
-      "time": "96721950",
-      "title": "光大期货1208热点追踪：橡胶又站上2万点了 这次能冲多高？",
-      "content": "光大期货1208热点追踪：橡胶又站上2万点了 这次能冲多高？",
-      "url": "https://finance.sina.com.cn/money/future/2026-12-08/doc-inkcmkmi3063314.shtml"
-    },
-    {
-      "time": "96721543",
-      "title": "美国海军披露伊朗战争爆发以来，航母部队服役人员出现14起自杀死亡事件",
-      "content": "美国海军披露伊朗战争爆发以来，航母部队服役人员出现14起自杀死亡事件",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmkmq2837320.shtml"
     }
   ],
   "analysis": [
@@ -134,6 +134,10 @@
     {
       "topic": "地缘政治",
       "comment": "关注潜在风险"
+    },
+    {
+      "topic": "金融/券商",
+      "comment": "权重股表现"
     }
   ],
   "total": 20,
