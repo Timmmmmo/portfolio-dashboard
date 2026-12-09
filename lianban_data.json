@@ -1,28 +1,15 @@
 {
-  "update_time": "2026-12-09 05:14",
+  "update_time": "2026-12-09 19:48",
   "days": 12,
   "data": {
-    "2026-09-04": {
-      "stocks": [
-        {
-          "code": "sh600865",
-          "name": "百大集团",
-          "streak": 2,
-          "sector": "主板",
-          "chg": 12.82
-        }
-      ],
-      "count": 1,
-      "max_streak": 2
-    },
     "2026-09-11": {
       "stocks": [
         {
-          "code": "sz002201",
-          "name": "九鼎新材",
+          "code": "sz000823",
+          "name": "超声电子",
           "streak": 2,
           "sector": "主板",
-          "chg": 11.23
+          "chg": 10.41
         }
       ],
       "count": 1,
@@ -41,27 +28,14 @@
       "count": 1,
       "max_streak": 2
     },
-    "2026-10-14": {
+    "2026-10-12": {
       "stocks": [
         {
-          "code": "sh600847",
-          "name": "万里股份",
+          "code": "sh603232",
+          "name": "格尔软件",
           "streak": 2,
           "sector": "主板",
-          "chg": 9.98
-        }
-      ],
-      "count": 1,
-      "max_streak": 2
-    },
-    "2026-10-22": {
-      "stocks": [
-        {
-          "code": "sh603330",
-          "name": "天洋新材",
-          "streak": 2,
-          "sector": "主板",
-          "chg": 11.0
+          "chg": 9.95
         }
       ],
       "count": 1,
@@ -75,6 +49,32 @@
           "streak": 2,
           "sector": "主板",
           "chg": 12.17
+        }
+      ],
+      "count": 1,
+      "max_streak": 2
+    },
+    "2026-10-27": {
+      "stocks": [
+        {
+          "code": "sh605333",
+          "name": "沪光股份",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 11.1
+        }
+      ],
+      "count": 1,
+      "max_streak": 2
+    },
+    "2026-10-28": {
+      "stocks": [
+        {
+          "code": "sh603037",
+          "name": "凯众股份",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 10.03
         }
       ],
       "count": 1,
@@ -96,18 +96,31 @@
     "2026-11-23": {
       "stocks": [
         {
-          "code": "sh600327",
-          "name": "大东方",
+          "code": "sh603004",
+          "name": "鼎龙科技",
           "streak": 2,
           "sector": "主板",
-          "chg": 12.5
+          "chg": 11.33
+        }
+      ],
+      "count": 1,
+      "max_streak": 2
+    },
+    "2026-11-24": {
+      "stocks": [
+        {
+          "code": "sh603030",
+          "name": "全筑股份",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 11.27
         },
         {
-          "code": "sh603466",
-          "name": "风语筑",
+          "code": "sh605255",
+          "name": "天普股份",
           "streak": 2,
           "sector": "主板",
-          "chg": 11.68
+          "chg": 13.11
         }
       ],
       "count": 2,
@@ -121,49 +134,9 @@
           "streak": 2,
           "sector": "主板",
           "chg": 10.39
-        },
-        {
-          "code": "sz002931",
-          "name": "锋龙股份",
-          "streak": 2,
-          "sector": "主板",
-          "chg": 14.02
-        }
-      ],
-      "count": 2,
-      "max_streak": 2
-    },
-    "2026-12-01": {
-      "stocks": [
-        {
-          "code": "sz000716",
-          "name": "黑芝麻",
-          "streak": 2,
-          "sector": "主板",
-          "chg": 10.0
         }
       ],
       "count": 1,
-      "max_streak": 2
-    },
-    "2026-12-02": {
-      "stocks": [
-        {
-          "code": "sh600130",
-          "name": "波导股份",
-          "streak": 2,
-          "sector": "主板",
-          "chg": 11.79
-        },
-        {
-          "code": "sz000525",
-          "name": "红太阳",
-          "streak": 2,
-          "sector": "主板",
-          "chg": 10.45
-        }
-      ],
-      "count": 2,
       "max_streak": 2
     },
     "2026-12-08": {
@@ -177,6 +150,47 @@
         }
       ],
       "count": 1,
+      "max_streak": 2
+    },
+    "2026-12-09": {
+      "stocks": [
+        {
+          "code": "sz002467",
+          "name": "二六三",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 12.17
+        },
+        {
+          "code": "sz003029",
+          "name": "吉大正元",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 11.04
+        },
+        {
+          "code": "sz002164",
+          "name": "宁波东力",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 10.01
+        },
+        {
+          "code": "sh603360",
+          "name": "百傲化学",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 9.98
+        },
+        {
+          "code": "sh603270",
+          "name": "金帝股份",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 11.1
+        }
+      ],
+      "count": 5,
       "max_streak": 2
     }
   }
