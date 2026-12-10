@@ -1,6 +1,30 @@
 {
-  "update_time": "2026-12-10 22:40",
+  "update_time": "2026-12-10 23:01",
   "news": [
+    {
+      "time": "96914781",
+      "title": "普京四小时记者会五大要点：从乌克兰到可口可乐",
+      "content": "普京四小时记者会五大要点：从乌克兰到可口可乐",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcsifz3718877.shtml"
+    },
+    {
+      "time": "96914538",
+      "title": "特朗普：为避免政府停摆 可能不得不采用众议院版本的临时拨款法案",
+      "content": "特朗普：为避免政府停摆 可能不得不采用众议院版本的临时拨款法案",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcsifz3715973.shtml"
+    },
+    {
+      "time": "96914241",
+      "title": "双C合并：国融证券连续三年IPO保荐撤否率为100% 投行手续费净收入大起大落",
+      "content": "双C合并：国融证券连续三年IPO保荐撤否率为100% 投行手续费净收入大起大落",
+      "url": "https://finance.sina.com.cn/stock/observe/2026-12-10/doc-inkcsihi5379250.shtml"
+    },
+    {
+      "time": "96913341",
+      "title": "分别作价1元，康美药业甩卖世纪国药中药股权及债权",
+      "content": "分别作价1元，康美药业甩卖世纪国药中药股权及债权",
+      "url": "https://finance.sina.com.cn/stock/s/2026-12-10/doc-inkcsihi5374479.shtml"
+    },
     {
       "time": "96913269",
       "title": "特朗普对美联储加息表示失望 称沃什“不愿挑战”其他决策者",
@@ -24,6 +48,12 @@
       "title": "谷歌AI眼镜登场，直面Meta竞争。它值得买吗？",
       "content": "谷歌AI眼镜登场，直面Meta竞争。它值得买吗？",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcsihe6346980.shtml"
+    },
+    {
+      "time": "96912716",
+      "title": "两大游资大笔买入冰雪概念股，散户席位却在撤退",
+      "content": "两大游资大笔买入冰雪概念股，散户席位却在撤退",
+      "url": "https://finance.sina.com.cn/stock/s/2026-12-10/doc-inkcsihe6360558.shtml"
     },
     {
       "time": "96912600",
@@ -90,42 +120,16 @@
       "title": "瑞银上调美联储加息预测 预计2027年1月和3月各加息一次",
       "content": "瑞银上调美联储加息预测 预计2027年1月和3月各加息一次",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcsihe6321110.shtml"
-    },
-    {
-      "time": "96910000",
-      "title": "中央经济工作会议七大看点",
-      "content": "中央经济工作会议七大看点",
-      "url": "https://finance.sina.com.cn/wm/2026-12-10/doc-inkcsihi5337574.shtml"
-    },
-    {
-      "time": "96909879",
-      "title": "受油价回落提振，美国11月通胀率为3.7%",
-      "content": "受油价回落提振，美国11月通胀率为3.7%",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcsihe6318975.shtml"
-    },
-    {
-      "time": "96909604",
-      "title": "601919，子公司签订113亿元合同！",
-      "content": "601919，子公司签订113亿元合同！",
-      "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-10/doc-inkcsihi5332385.shtml"
-    },
-    {
-      "time": "96909405",
-      "title": "盘前：纳指期货跌0.66% Nscale数据中心停工加剧AI基建担忧",
-      "content": "盘前：纳指期货跌0.66% Nscale数据中心停工加剧AI基建担忧",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcsihe6324556.shtml"
-    },
-    {
-      "time": "96908999",
-      "title": "重大资产重组！百亿A股公司明起停牌，今日股价大涨",
-      "content": "重大资产重组！百亿A股公司明起停牌，今日股价大涨",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-10/doc-inkcsifz3665868.shtml"
     }
   ],
   "analysis": [
     {
       "topic": "AI应用",
       "comment": "科技主线持续催化"
+    },
+    {
+      "topic": "短线情绪",
+      "comment": "市场活跃度指标"
     },
     {
       "topic": "消费/游戏",
