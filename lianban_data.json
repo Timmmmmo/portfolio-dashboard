@@ -1,20 +1,7 @@
 {
-  "update_time": "2026-12-11 23:29",
-  "days": 16,
+  "update_time": "2026-12-12 00:01",
+  "days": 15,
   "data": {
-    "2026-09-04": {
-      "stocks": [
-        {
-          "code": "sh600865",
-          "name": "百大集团",
-          "streak": 2,
-          "sector": "主板",
-          "chg": 12.82
-        }
-      ],
-      "count": 1,
-      "max_streak": 2
-    },
     "2026-09-08": {
       "stocks": [
         {
