@@ -1,6 +1,6 @@
 {
-  "update_time": "2026-12-10 23:01",
-  "days": 13,
+  "update_time": "2026-12-11 10:24",
+  "days": 19,
   "data": {
     "2026-09-04": {
       "stocks": [
@@ -15,31 +15,44 @@
       "count": 1,
       "max_streak": 2
     },
-    "2026-09-21": {
+    "2026-09-08": {
       "stocks": [
         {
-          "code": "sz002285",
-          "name": "世联行",
+          "code": "sz002172",
+          "name": "澳洋健康",
           "streak": 2,
           "sector": "主板",
-          "chg": 10.8
+          "chg": 9.94
         }
       ],
       "count": 1,
       "max_streak": 2
     },
-    "2026-09-24": {
+    "2026-09-14": {
       "stocks": [
         {
-          "code": "sh600802",
-          "name": "福建水泥",
+          "code": "sh605058",
+          "name": "澳弘电子",
           "streak": 2,
           "sector": "主板",
-          "chg": 14.14
+          "chg": 12.12
         }
       ],
       "count": 1,
       "max_streak": 2
+    },
+    "2026-09-15": {
+      "stocks": [
+        {
+          "code": "sh605058",
+          "name": "澳弘电子",
+          "streak": 3,
+          "sector": "主板",
+          "chg": 11.02
+        }
+      ],
+      "count": 1,
+      "max_streak": 3
     },
     "2026-10-12": {
       "stocks": [
@@ -49,6 +62,32 @@
           "streak": 2,
           "sector": "主板",
           "chg": 9.95
+        }
+      ],
+      "count": 1,
+      "max_streak": 2
+    },
+    "2026-10-13": {
+      "stocks": [
+        {
+          "code": "sh603968",
+          "name": "醋化股份",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 10.46
+        }
+      ],
+      "count": 1,
+      "max_streak": 2
+    },
+    "2026-10-15": {
+      "stocks": [
+        {
+          "code": "sh601811",
+          "name": "新华文轩",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 12.63
         }
       ],
       "count": 1,
@@ -67,6 +106,19 @@
       "count": 1,
       "max_streak": 2
     },
+    "2026-10-23": {
+      "stocks": [
+        {
+          "code": "sh603528",
+          "name": "多伦科技",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 14.81
+        }
+      ],
+      "count": 1,
+      "max_streak": 2
+    },
     "2026-10-27": {
       "stocks": [
         {
@@ -80,14 +132,66 @@
       "count": 1,
       "max_streak": 2
     },
+    "2026-11-09": {
+      "stocks": [
+        {
+          "code": "sh600371",
+          "name": "万向德农",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 9.93
+        }
+      ],
+      "count": 1,
+      "max_streak": 2
+    },
+    "2026-11-10": {
+      "stocks": [
+        {
+          "code": "sh603706",
+          "name": "东方环宇",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 11.05
+        }
+      ],
+      "count": 1,
+      "max_streak": 2
+    },
+    "2026-11-11": {
+      "stocks": [
+        {
+          "code": "sh603706",
+          "name": "东方环宇",
+          "streak": 3,
+          "sector": "主板",
+          "chg": 9.95
+        }
+      ],
+      "count": 1,
+      "max_streak": 3
+    },
+    "2026-11-12": {
+      "stocks": [
+        {
+          "code": "sh603706",
+          "name": "东方环宇",
+          "streak": 4,
+          "sector": "主板",
+          "chg": 11.96
+        }
+      ],
+      "count": 1,
+      "max_streak": 4
+    },
     "2026-11-23": {
       "stocks": [
         {
-          "code": "sh603466",
-          "name": "风语筑",
+          "code": "sh600327",
+          "name": "大东方",
           "streak": 2,
           "sector": "主板",
-          "chg": 11.68
+          "chg": 12.5
         }
       ],
       "count": 1,
@@ -106,32 +210,6 @@
       "count": 1,
       "max_streak": 2
     },
-    "2026-11-26": {
-      "stocks": [
-        {
-          "code": "sh603324",
-          "name": "盛剑科技",
-          "streak": 2,
-          "sector": "主板",
-          "chg": 10.01
-        }
-      ],
-      "count": 1,
-      "max_streak": 2
-    },
-    "2026-11-30": {
-      "stocks": [
-        {
-          "code": "sz001393",
-          "name": "维通利",
-          "streak": 2,
-          "sector": "主板",
-          "chg": 10.01
-        }
-      ],
-      "count": 1,
-      "max_streak": 2
-    },
     "2026-12-01": {
       "stocks": [
         {
@@ -145,41 +223,34 @@
       "count": 1,
       "max_streak": 2
     },
+    "2026-12-02": {
+      "stocks": [
+        {
+          "code": "sz000525",
+          "name": "红太阳",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 10.45
+        }
+      ],
+      "count": 1,
+      "max_streak": 2
+    },
     "2026-12-09": {
       "stocks": [
         {
-          "code": "sz002467",
-          "name": "二六三",
+          "code": "sz003029",
+          "name": "吉大正元",
           "streak": 2,
           "sector": "主板",
-          "chg": 12.17
+          "chg": 11.04
         },
         {
-          "code": "sh603360",
-          "name": "百傲化学",
+          "code": "sh603270",
+          "name": "金帝股份",
           "streak": 2,
           "sector": "主板",
-          "chg": 9.98
-        }
-      ],
-      "count": 2,
-      "max_streak": 2
-    },
-    "2026-12-10": {
-      "stocks": [
-        {
-          "code": "sz000428",
-          "name": "华天酒店",
-          "streak": 2,
-          "sector": "主板",
-          "chg": 10.53
-        },
-        {
-          "code": "sz000555",
-          "name": "神州信息",
-          "streak": 2,
-          "sector": "主板",
-          "chg": 10.06
+          "chg": 11.1
         }
       ],
       "count": 2,
