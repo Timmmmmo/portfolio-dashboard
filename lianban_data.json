@@ -1,6 +1,6 @@
 {
-  "update_time": "2026-12-15 14:19",
-  "days": 8,
+  "update_time": "2026-12-16 03:42",
+  "days": 9,
   "data": {
     "2026-10-23": {
       "stocks": [
@@ -10,6 +10,19 @@
           "streak": 2,
           "sector": "主板",
           "chg": 12.17
+        }
+      ],
+      "count": 1,
+      "max_streak": 2
+    },
+    "2026-10-27": {
+      "stocks": [
+        {
+          "code": "sh605333",
+          "name": "沪光股份",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 11.1
         }
       ],
       "count": 1,
