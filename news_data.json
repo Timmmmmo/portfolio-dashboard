@@ -1,11 +1,23 @@
 {
-  "update_time": "2026-12-16 19:53",
+  "update_time": "2026-12-16 20:02",
   "news": [
+    {
+      "time": "97422146",
+      "title": "民调：多数选民给特朗普的AI治理打低分",
+      "content": "民调：多数选民给特朗普的AI治理打低分",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkeirqq1292794.shtml"
+    },
     {
       "time": "97421848",
       "title": "特朗普曾在加密市场赚得盆满钵满，如今家族数十亿账面财富快速蒸发",
       "content": "特朗普曾在加密市场赚得盆满钵满，如今家族数十亿账面财富快速蒸发",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkeirqi1888189.shtml"
+    },
+    {
+      "time": "97421773",
+      "title": "新老实控人双双被立案，昔日16倍“大牛股”又遭监管挑战",
+      "content": "新老实控人双双被立案，昔日16倍“大牛股”又遭监管挑战",
+      "url": "https://finance.sina.com.cn/stock/s/2026-12-16/doc-inkeirqi1892054.shtml"
     },
     {
       "time": "97420814",
@@ -108,24 +120,16 @@
       "title": "10款取消备案、15款被约谈、26款被通报，这些APP涉诈情况突出！",
       "content": "10款取消备案、15款被约谈、26款被通报，这些APP涉诈情况突出！",
       "url": "https://finance.sina.com.cn/wm/2026-12-16/doc-inkeirqi1819860.shtml"
-    },
-    {
-      "time": "97414542",
-      "title": "报道：美俄乌代表周三将在乌克兰与白俄罗斯边境举行会晤",
-      "content": "报道：美俄乌代表周三将在乌克兰与白俄罗斯边境举行会晤",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkeimhs1324798.shtml"
-    },
-    {
-      "time": "97414514",
-      "title": "Fireworks获 Atreides、Valor领投，估值接近320亿美元",
-      "content": "Fireworks获 Atreides、Valor领投，估值接近320亿美元",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkeimhm1922978.shtml"
     }
   ],
   "analysis": [
     {
       "topic": "半导体/AI",
       "comment": "产业链催化，利好国产替代"
+    },
+    {
+      "topic": "AI应用",
+      "comment": "科技主线持续催化"
     },
     {
       "topic": "金融/券商",
