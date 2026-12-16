@@ -1,7 +1,59 @@
 {
-  "update_time": "2026-12-16 03:58",
-  "days": 9,
+  "update_time": "2026-12-16 12:12",
+  "days": 13,
   "data": {
+    "2026-09-11": {
+      "stocks": [
+        {
+          "code": "sz000823",
+          "name": "超声电子",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 10.41
+        }
+      ],
+      "count": 1,
+      "max_streak": 2
+    },
+    "2026-09-14": {
+      "stocks": [
+        {
+          "code": "sh605058",
+          "name": "澳弘电子",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 12.12
+        }
+      ],
+      "count": 1,
+      "max_streak": 2
+    },
+    "2026-09-15": {
+      "stocks": [
+        {
+          "code": "sh605058",
+          "name": "澳弘电子",
+          "streak": 3,
+          "sector": "主板",
+          "chg": 11.02
+        }
+      ],
+      "count": 1,
+      "max_streak": 3
+    },
+    "2026-10-12": {
+      "stocks": [
+        {
+          "code": "sh603232",
+          "name": "格尔软件",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 9.95
+        }
+      ],
+      "count": 1,
+      "max_streak": 2
+    },
     "2026-10-23": {
       "stocks": [
         {
@@ -15,14 +67,14 @@
       "count": 1,
       "max_streak": 2
     },
-    "2026-10-27": {
+    "2026-10-28": {
       "stocks": [
         {
-          "code": "sh605333",
-          "name": "沪光股份",
+          "code": "sh603037",
+          "name": "凯众股份",
           "streak": 2,
           "sector": "主板",
-          "chg": 11.1
+          "chg": 10.03
         }
       ],
       "count": 1,
@@ -31,50 +83,24 @@
     "2026-11-10": {
       "stocks": [
         {
-          "code": "sh603706",
-          "name": "东方环宇",
+          "code": "sh600892",
+          "name": "大晟文化",
           "streak": 2,
           "sector": "主板",
-          "chg": 11.05
+          "chg": 13.36
         }
       ],
       "count": 1,
       "max_streak": 2
     },
-    "2026-11-11": {
+    "2026-11-19": {
       "stocks": [
         {
-          "code": "sh603706",
-          "name": "东方环宇",
-          "streak": 3,
-          "sector": "主板",
-          "chg": 9.95
-        }
-      ],
-      "count": 1,
-      "max_streak": 3
-    },
-    "2026-11-12": {
-      "stocks": [
-        {
-          "code": "sh603706",
-          "name": "东方环宇",
-          "streak": 4,
-          "sector": "主板",
-          "chg": 11.96
-        }
-      ],
-      "count": 1,
-      "max_streak": 4
-    },
-    "2026-11-24": {
-      "stocks": [
-        {
-          "code": "sh605255",
-          "name": "天普股份",
+          "code": "sz002146",
+          "name": "荣盛发展",
           "streak": 2,
           "sector": "主板",
-          "chg": 13.11
+          "chg": 13.33
         }
       ],
       "count": 1,
@@ -88,6 +114,19 @@
           "streak": 2,
           "sector": "主板",
           "chg": 14.02
+        }
+      ],
+      "count": 1,
+      "max_streak": 2
+    },
+    "2026-12-02": {
+      "stocks": [
+        {
+          "code": "sh600130",
+          "name": "波导股份",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 11.79
         }
       ],
       "count": 1,
@@ -109,11 +148,24 @@
     "2026-12-09": {
       "stocks": [
         {
-          "code": "sz002467",
-          "name": "二六三",
+          "code": "sh603360",
+          "name": "百傲化学",
           "streak": 2,
           "sector": "主板",
-          "chg": 12.17
+          "chg": 9.98
+        }
+      ],
+      "count": 1,
+      "max_streak": 2
+    },
+    "2026-12-16": {
+      "stocks": [
+        {
+          "code": "sz001212",
+          "name": "中旗新材",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 15.4
         }
       ],
       "count": 1,
