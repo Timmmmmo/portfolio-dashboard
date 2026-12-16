@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-16 12:12",
+  "update_time": "2026-12-16 19:52",
   "days": 13,
   "data": {
     "2026-09-11": {
@@ -80,6 +80,19 @@
       "count": 1,
       "max_streak": 2
     },
+    "2026-11-09": {
+      "stocks": [
+        {
+          "code": "sh600371",
+          "name": "万向德农",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 9.93
+        }
+      ],
+      "count": 1,
+      "max_streak": 2
+    },
     "2026-11-10": {
       "stocks": [
         {
@@ -148,6 +161,13 @@
     "2026-12-09": {
       "stocks": [
         {
+          "code": "sz002467",
+          "name": "二六三",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 12.17
+        },
+        {
           "code": "sh603360",
           "name": "百傲化学",
           "streak": 2,
@@ -155,20 +175,7 @@
           "chg": 9.98
         }
       ],
-      "count": 1,
-      "max_streak": 2
-    },
-    "2026-12-16": {
-      "stocks": [
-        {
-          "code": "sz001212",
-          "name": "中旗新材",
-          "streak": 2,
-          "sector": "主板",
-          "chg": 15.4
-        }
-      ],
-      "count": 1,
+      "count": 2,
       "max_streak": 2
     }
   }
