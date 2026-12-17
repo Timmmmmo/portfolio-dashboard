@@ -1,45 +1,19 @@
 {
-  "update_time": "2026-12-17 03:20",
-  "days": 13,
+  "update_time": "2026-12-17 14:22",
+  "days": 11,
   "data": {
     "2026-09-11": {
       "stocks": [
         {
-          "code": "sz000823",
-          "name": "超声电子",
+          "code": "sz002201",
+          "name": "九鼎新材",
           "streak": 2,
           "sector": "主板",
-          "chg": 10.41
+          "chg": 11.23
         }
       ],
       "count": 1,
       "max_streak": 2
-    },
-    "2026-09-14": {
-      "stocks": [
-        {
-          "code": "sh605058",
-          "name": "澳弘电子",
-          "streak": 2,
-          "sector": "主板",
-          "chg": 12.12
-        }
-      ],
-      "count": 1,
-      "max_streak": 2
-    },
-    "2026-09-15": {
-      "stocks": [
-        {
-          "code": "sh605058",
-          "name": "澳弘电子",
-          "streak": 3,
-          "sector": "主板",
-          "chg": 11.02
-        }
-      ],
-      "count": 1,
-      "max_streak": 3
     },
     "2026-10-12": {
       "stocks": [
@@ -67,6 +41,26 @@
       "count": 1,
       "max_streak": 2
     },
+    "2026-10-27": {
+      "stocks": [
+        {
+          "code": "sh605333",
+          "name": "沪光股份",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 11.1
+        },
+        {
+          "code": "sz001318",
+          "name": "阳光乳业",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 12.04
+        }
+      ],
+      "count": 2,
+      "max_streak": 2
+    },
     "2026-10-28": {
       "stocks": [
         {
@@ -80,40 +74,14 @@
       "count": 1,
       "max_streak": 2
     },
-    "2026-11-09": {
+    "2026-11-23": {
       "stocks": [
         {
-          "code": "sh600371",
-          "name": "万向德农",
+          "code": "sh605018",
+          "name": "长华集团",
           "streak": 2,
           "sector": "主板",
-          "chg": 9.93
-        }
-      ],
-      "count": 1,
-      "max_streak": 2
-    },
-    "2026-11-10": {
-      "stocks": [
-        {
-          "code": "sh600892",
-          "name": "大晟文化",
-          "streak": 2,
-          "sector": "主板",
-          "chg": 13.36
-        }
-      ],
-      "count": 1,
-      "max_streak": 2
-    },
-    "2026-11-19": {
-      "stocks": [
-        {
-          "code": "sz002146",
-          "name": "荣盛发展",
-          "streak": 2,
-          "sector": "主板",
-          "chg": 13.33
+          "chg": 12.56
         }
       ],
       "count": 1,
@@ -122,11 +90,11 @@
     "2026-11-30": {
       "stocks": [
         {
-          "code": "sz002931",
-          "name": "锋龙股份",
+          "code": "sz002164",
+          "name": "宁波东力",
           "streak": 2,
           "sector": "主板",
-          "chg": 14.02
+          "chg": 10.39
         }
       ],
       "count": 1,
@@ -135,24 +103,11 @@
     "2026-12-02": {
       "stocks": [
         {
-          "code": "sh600130",
-          "name": "波导股份",
+          "code": "sz000525",
+          "name": "红太阳",
           "streak": 2,
           "sector": "主板",
-          "chg": 11.79
-        }
-      ],
-      "count": 1,
-      "max_streak": 2
-    },
-    "2026-12-08": {
-      "stocks": [
-        {
-          "code": "sz001306",
-          "name": "夏厦精密",
-          "streak": 2,
-          "sector": "主板",
-          "chg": 10.07
+          "chg": 10.45
         }
       ],
       "count": 1,
@@ -168,11 +123,58 @@
           "chg": 12.17
         },
         {
-          "code": "sh603360",
-          "name": "百傲化学",
+          "code": "sz003029",
+          "name": "吉大正元",
           "streak": 2,
           "sector": "主板",
-          "chg": 9.98
+          "chg": 11.04
+        },
+        {
+          "code": "sz002164",
+          "name": "宁波东力",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 10.01
+        },
+        {
+          "code": "sh603270",
+          "name": "金帝股份",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 11.1
+        }
+      ],
+      "count": 4,
+      "max_streak": 2
+    },
+    "2026-12-10": {
+      "stocks": [
+        {
+          "code": "sz000428",
+          "name": "华天酒店",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 10.53
+        }
+      ],
+      "count": 1,
+      "max_streak": 2
+    },
+    "2026-12-17": {
+      "stocks": [
+        {
+          "code": "sz002017",
+          "name": "东信和平",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 10.42
+        },
+        {
+          "code": "sh603232",
+          "name": "格尔软件",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 12.67
         }
       ],
       "count": 2,
