@@ -1,94 +1,28 @@
 {
-  "update_time": "2026-12-22 02:42",
-  "days": 10,
+  "update_time": "2026-12-22 14:55",
+  "days": 5,
   "data": {
-    "2026-10-12": {
-      "stocks": [
-        {
-          "code": "sh603232",
-          "name": "格尔软件",
-          "streak": 2,
-          "sector": "主板",
-          "chg": 9.95
-        }
-      ],
-      "count": 1,
-      "max_streak": 2
-    },
-    "2026-10-23": {
-      "stocks": [
-        {
-          "code": "sh603528",
-          "name": "多伦科技",
-          "streak": 2,
-          "sector": "主板",
-          "chg": 14.81
-        }
-      ],
-      "count": 1,
-      "max_streak": 2
-    },
-    "2026-11-10": {
-      "stocks": [
-        {
-          "code": "sh600892",
-          "name": "大晟文化",
-          "streak": 2,
-          "sector": "主板",
-          "chg": 13.36
-        }
-      ],
-      "count": 1,
-      "max_streak": 2
-    },
-    "2026-11-23": {
-      "stocks": [
-        {
-          "code": "sh600715",
-          "name": "文投控股",
-          "streak": 2,
-          "sector": "主板",
-          "chg": 15.38
-        },
-        {
-          "code": "sh605018",
-          "name": "长华集团",
-          "streak": 2,
-          "sector": "主板",
-          "chg": 12.56
-        },
-        {
-          "code": "sh603466",
-          "name": "风语筑",
-          "streak": 2,
-          "sector": "主板",
-          "chg": 11.68
-        }
-      ],
-      "count": 3,
-      "max_streak": 2
-    },
-    "2026-11-24": {
-      "stocks": [
-        {
-          "code": "sh600715",
-          "name": "文投控股",
-          "streak": 3,
-          "sector": "主板",
-          "chg": 12.14
-        }
-      ],
-      "count": 1,
-      "max_streak": 3
-    },
     "2026-11-30": {
       "stocks": [
         {
-          "code": "sz002164",
-          "name": "宁波东力",
+          "code": "sz002931",
+          "name": "锋龙股份",
           "streak": 2,
           "sector": "主板",
-          "chg": 10.39
+          "chg": 14.02
+        }
+      ],
+      "count": 1,
+      "max_streak": 2
+    },
+    "2026-12-01": {
+      "stocks": [
+        {
+          "code": "sz000716",
+          "name": "黑芝麻",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 10.0
         }
       ],
       "count": 1,
@@ -107,61 +41,27 @@
       "count": 1,
       "max_streak": 2
     },
-    "2026-12-09": {
+    "2026-12-08": {
       "stocks": [
         {
-          "code": "sz002467",
-          "name": "二六三",
+          "code": "sz001306",
+          "name": "夏厦精密",
           "streak": 2,
           "sector": "主板",
-          "chg": 12.17
-        },
-        {
-          "code": "sz003029",
-          "name": "吉大正元",
-          "streak": 2,
-          "sector": "主板",
-          "chg": 11.04
-        },
-        {
-          "code": "sz002164",
-          "name": "宁波东力",
-          "streak": 2,
-          "sector": "主板",
-          "chg": 10.01
-        },
+          "chg": 10.07
+        }
+      ],
+      "count": 1,
+      "max_streak": 2
+    },
+    "2026-12-09": {
+      "stocks": [
         {
           "code": "sh603360",
           "name": "百傲化学",
           "streak": 2,
           "sector": "主板",
           "chg": 9.98
-        }
-      ],
-      "count": 4,
-      "max_streak": 2
-    },
-    "2026-12-10": {
-      "stocks": [
-        {
-          "code": "sz000555",
-          "name": "神州信息",
-          "streak": 2,
-          "sector": "主板",
-          "chg": 10.06
-        }
-      ],
-      "count": 1,
-      "max_streak": 2
-    },
-    "2026-12-17": {
-      "stocks": [
-        {
-          "code": "sh603232",
-          "name": "格尔软件",
-          "streak": 2,
-          "sector": "主板",
-          "chg": 11.54
         }
       ],
       "count": 1,
