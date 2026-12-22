@@ -1,6 +1,24 @@
 {
-  "update_time": "2026-12-22 14:56",
+  "update_time": "2026-12-22 15:15",
   "news": [
+    {
+      "time": "97923635",
+      "title": "十大投行预计美联储明年1月将加息 韩国央行预计美联储将加息两次",
+      "content": "十大投行预计美联储明年1月将加息 韩国央行预计美联储将加息两次",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeyxxp7149073.shtml"
+    },
+    {
+      "time": "97923110",
+      "title": "收评|国内期货主力合约涨跌不一 沪银、钯跌超3%",
+      "content": "收评|国内期货主力合约涨跌不一 沪银、钯跌超3%",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-22/doc-inkeyxxu2534709.shtml"
+    },
+    {
+      "time": "97922979",
+      "title": "美国国会通过法案 禁止Kalshi、Polymarket等平台开展战争、死亡类投注",
+      "content": "美国国会通过法案 禁止Kalshi、Polymarket等平台开展战争、死亡类投注",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeyxxw1816697.shtml"
+    },
     {
       "time": "97922513",
       "title": "英国寻求盟友协助打造主权AI模型",
@@ -50,6 +68,12 @@
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeytrw2646882.shtml"
     },
     {
+      "time": "97921480",
+      "title": "金价三周低点保卫战：3600美元下方为何仍有韧性？PCE数据或成下一根导火索",
+      "content": "金价三周低点保卫战：3600美元下方为何仍有韧性？PCE数据或成下一根导火索",
+      "url": "https://finance.sina.com.cn/money/nmetal/hjzx/2026-12-22/doc-inkeytrw2646798.shtml"
+    },
+    {
       "time": "97921400",
       "title": "Anthropic预计最快明年夏天实现AI自我迭代 限速监管迫在眉睫",
       "content": "Anthropic预计最快明年夏天实现AI自我迭代 限速监管迫在眉睫",
@@ -96,44 +120,12 @@
       "title": "沙特公共投资基金总裁鲁梅延：2026年以来已在海外投资490亿美元",
       "content": "沙特公共投资基金总裁鲁梅延：2026年以来已在海外投资490亿美元",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeytrw2635643.shtml"
-    },
-    {
-      "time": "97920592",
-      "title": "三星芯片部门员工下半年绩效奖金最高可达月基本工资的100%",
-      "content": "三星芯片部门员工下半年绩效奖金最高可达月基本工资的100%",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeytrr7242491.shtml"
-    },
-    {
-      "time": "97920465",
-      "title": "“大空头”伯里：AI泡沫已破灭，做空Anthropic时机已近",
-      "content": "“大空头”伯里：AI泡沫已破灭，做空Anthropic时机已近",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeytrw2633641.shtml"
-    },
-    {
-      "time": "97920198",
-      "title": "特朗普：民主党给伊朗颁发了“希望证书”",
-      "content": "特朗普：民主党给伊朗颁发了“希望证书”",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeytrw2630427.shtml"
-    },
-    {
-      "time": "97920132",
-      "title": "亚马逊视频订阅分销业务亮眼，广告收入承压",
-      "content": "亚马逊视频订阅分销业务亮眼，广告收入承压",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeytrr7236921.shtml"
     }
   ],
   "analysis": [
     {
-      "topic": "半导体/AI",
-      "comment": "产业链催化，利好国产替代"
-    },
-    {
       "topic": "AI应用",
       "comment": "科技主线持续催化"
-    },
-    {
-      "topic": "地缘政治",
-      "comment": "关注潜在风险"
     }
   ],
   "total": 20,
