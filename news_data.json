@@ -1,6 +1,54 @@
 {
-  "update_time": "2026-12-22 23:13",
+  "update_time": "2026-12-23 00:32",
   "news": [
+    {
+      "time": "97955645",
+      "title": "Access Industries将收购布莱恩・罗伯茨持有的Versant Media股权",
+      "content": "Access Industries将收购布莱恩・罗伯茨持有的Versant Media股权",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkezvcn1712811.shtml"
+    },
+    {
+      "time": "97955511",
+      "title": "巴克莱调查：近四分之三投资者预计AI基础设施支出将在2028年底前见顶",
+      "content": "巴克莱调查：近四分之三投资者预计AI基础设施支出将在2028年底前见顶",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkezqvq0911934.shtml"
+    },
+    {
+      "time": "97954123",
+      "title": "为什么OpenAI的Ada很可能是循环Transformer的绝佳范例",
+      "content": "为什么OpenAI的Ada很可能是循环Transformer的绝佳范例",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkezqvq1830530.shtml"
+    },
+    {
+      "time": "97953650",
+      "title": "2.1万亿美元债务压顶 最脆弱借款人的苦日子还在后头",
+      "content": "2.1万亿美元债务压顶 最脆弱借款人的苦日子还在后头",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkezqvf7111472.shtml"
+    },
+    {
+      "time": "97953546",
+      "title": "美国消费者信心下滑 几乎抹去中期选举后全部升幅",
+      "content": "美国消费者信心下滑 几乎抹去中期选举后全部升幅",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkezqvt4945218.shtml"
+    },
+    {
+      "time": "97953521",
+      "title": "吉利德科学因血液肿瘤疗法获FDA批准而上涨",
+      "content": "吉利德科学因血液肿瘤疗法获FDA批准而上涨",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkezqvt4944992.shtml"
+    },
+    {
+      "time": "97953414",
+      "title": "哈特福德保险集团获 Raymond James 上调评级，股价上涨2%",
+      "content": "哈特福德保险集团获 Raymond James 上调评级，股价上涨2%",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkezqvq0893351.shtml"
+    },
+    {
+      "time": "97952933",
+      "title": "美国12月消费者信心指数降至92.2 低于所有预期",
+      "content": "美国12月消费者信心指数降至92.2 低于所有预期",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkezqvf7104542.shtml"
+    },
     {
       "time": "97952037",
       "title": "Voyager Technologies获得NASA合同",
@@ -72,54 +120,6 @@
       "title": "筹划控制权变更，两家A股公司明起停牌",
       "content": "筹划控制权变更，两家A股公司明起停牌",
       "url": "https://finance.sina.com.cn/stock/s/2026-12-22/doc-inkezqvq1751736.shtml"
-    },
-    {
-      "time": "97946769",
-      "title": "002005，筹划重要收购！将切入算力赛道",
-      "content": "002005，筹划重要收购！将切入算力赛道",
-      "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-22/doc-inkezqvf7045952.shtml"
-    },
-    {
-      "time": "97946684",
-      "title": "古驰员工对创意总监德姆纳迁往洛杉矶表达不满",
-      "content": "古驰员工对创意总监德姆纳迁往洛杉矶表达不满",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkezkps0943037.shtml"
-    },
-    {
-      "time": "97946585",
-      "title": "巴克莱调查：多数投资者认为AI资本开支热潮将于2028年见顶",
-      "content": "巴克莱调查：多数投资者认为AI资本开支热潮将于2028年见顶",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkezkpv5001613.shtml"
-    },
-    {
-      "time": "97946229",
-      "title": "盘前：纳指期货跌1.50% 芯片股大跌",
-      "content": "盘前：纳指期货跌1.50% 芯片股大跌",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkezkps0946776.shtml"
-    },
-    {
-      "time": "97946149",
-      "title": "ADP：截至12月5日的四周 美国私营部门就业人数平均每周增加4,750人",
-      "content": "ADP：截至12月5日的四周 美国私营部门就业人数平均每周增加4,750人",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkezkps0936245.shtml"
-    },
-    {
-      "time": "97945608",
-      "title": "三星博通启动PLP面板级封装 攻坚超大AI芯片",
-      "content": "三星博通启动PLP面板级封装 攻坚超大AI芯片",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkezkps0930379.shtml"
-    },
-    {
-      "time": "97945458",
-      "title": "000838、600187，可能被终止上市！最新海外机构调研股来了",
-      "content": "000838、600187，可能被终止上市！最新海外机构调研股来了",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-22/doc-inkezkps1861005.shtml"
-    },
-    {
-      "time": "97945441",
-      "title": "阿波罗基金将收购美国领先独立电力生产商 Silicon Ranch 的战略少数股权",
-      "content": "阿波罗基金将收购美国领先独立电力生产商 Silicon Ranch 的战略少数股权",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkezkpi7154662.shtml"
     }
   ],
   "analysis": [
@@ -138,6 +138,14 @@
     {
       "topic": "资金面",
       "comment": "市场情绪指标"
+    },
+    {
+      "topic": "消费/游戏",
+      "comment": "内需复苏进度"
+    },
+    {
+      "topic": "金融/券商",
+      "comment": "权重股表现"
     }
   ],
   "total": 20,
