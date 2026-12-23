@@ -1,6 +1,6 @@
 {
-  "update_time": "2026-12-23 14:51",
-  "days": 13,
+  "update_time": "2026-12-23 22:36",
+  "days": 14,
   "data": {
     "2026-10-12": {
       "stocks": [
@@ -101,6 +101,19 @@
           "streak": 2,
           "sector": "主板",
           "chg": 11.33
+        }
+      ],
+      "count": 1,
+      "max_streak": 2
+    },
+    "2026-11-24": {
+      "stocks": [
+        {
+          "code": "sh600261",
+          "name": "阳光照明",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 12.27
         }
       ],
       "count": 1,
