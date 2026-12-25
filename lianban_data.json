@@ -1,6 +1,6 @@
 {
-  "update_time": "2026-12-25 14:37",
-  "days": 4,
+  "update_time": "2026-12-25 15:26",
+  "days": 5,
   "data": {
     "2026-10-12": {
       "stocks": [
@@ -10,6 +10,19 @@
           "streak": 2,
           "sector": "主板",
           "chg": 9.95
+        }
+      ],
+      "count": 1,
+      "max_streak": 2
+    },
+    "2026-11-23": {
+      "stocks": [
+        {
+          "code": "sh603004",
+          "name": "鼎龙科技",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 11.33
         }
       ],
       "count": 1,
