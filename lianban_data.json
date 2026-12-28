@@ -1,6 +1,6 @@
 {
-  "update_time": "2026-12-28 15:08",
-  "days": 11,
+  "update_time": "2026-12-28 15:44",
+  "days": 12,
   "data": {
     "2026-09-28": {
       "stocks": [
@@ -15,14 +15,14 @@
       "count": 1,
       "max_streak": 2
     },
-    "2026-10-15": {
+    "2026-10-12": {
       "stocks": [
         {
-          "code": "sh601811",
-          "name": "新华文轩",
+          "code": "sh603232",
+          "name": "格尔软件",
           "streak": 2,
           "sector": "主板",
-          "chg": 12.63
+          "chg": 9.95
         }
       ],
       "count": 1,
@@ -113,14 +113,14 @@
       "count": 1,
       "max_streak": 3
     },
-    "2026-11-26": {
+    "2026-12-02": {
       "stocks": [
         {
-          "code": "sh603324",
-          "name": "盛剑科技",
+          "code": "sz000525",
+          "name": "红太阳",
           "streak": 2,
           "sector": "主板",
-          "chg": 10.01
+          "chg": 10.45
         }
       ],
       "count": 1,
@@ -147,6 +147,19 @@
           "streak": 2,
           "sector": "主板",
           "chg": 10.06
+        }
+      ],
+      "count": 1,
+      "max_streak": 2
+    },
+    "2026-12-17": {
+      "stocks": [
+        {
+          "code": "sh603232",
+          "name": "格尔软件",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 11.54
         }
       ],
       "count": 1,
