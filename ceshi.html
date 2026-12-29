@@ -29,6 +29,16 @@ h1{font-size:26px;font-weight:800;text-align:center;background:linear-gradient(9
 .share-btn{width:100%;padding:15px;border:none;border-radius:14px;background:linear-gradient(90deg,#ffd166,#ff8fa3);color:#1a1a2e;font-size:16px;font-weight:800;cursor:pointer}
 .tip{font-size:12px;color:#6b7688;text-align:center;margin-top:14px;line-height:1.6}
 .loading{text-align:center;color:#ff8fa3;font-size:18px;font-weight:700;margin:40px 0}
+.paywall{text-align:center}
+.lock-title{font-size:20px;font-weight:800;margin:6px 0 14px}
+.blur{filter:blur(9px);font-size:40px;font-weight:900;margin:10px 0;user-select:none;background:linear-gradient(90deg,#ffd166,#ff6b6b);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.price{font-size:46px;font-weight:900;color:#ffd166;margin:16px 0 4px}
+.price span{font-size:20px;color:#a8b3c7}
+.pay-hint{font-size:14px;color:#a8b3c7;line-height:1.7;margin-bottom:18px}
+.qr{width:220px;height:220px;object-fit:contain;background:#fff;border-radius:14px;padding:8px;margin:0 auto 14px;display:block}
+.qr-fallback{width:220px;height:220px;border:2px dashed #ff8fa3;border-radius:14px;display:flex;align-items:center;justify-content:center;color:#a8b3c7;font-size:13px;margin:0 auto 14px;padding:16px;line-height:1.6}
+.unlock-btn{width:100%;padding:15px;border:none;border-radius:14px;background:linear-gradient(90deg,#ff6b6b,#ff8fa3);color:#fff;font-size:16px;font-weight:700;cursor:pointer;margin-top:6px}
+.unlock-btn:active{transform:scale(.97)}
 </style>
 </head>
 <body>
@@ -48,6 +58,21 @@ h1{font-size:26px;font-weight:800;text-align:center;background:linear-gradient(9
   <div class="q-num" id="qnum">1 / 12</div>
   <div class="q" id="q"></div>
   <div class="opts" id="opts"></div>
+</div>
+
+<!-- 结果（付费解锁） -->
+<div id="paywall" class="card hidden">
+  <div class="paywall">
+    <div class="lock-title">你的 2026 消费人格是：</div>
+    <div class="blur" id="locktag">钱全进胃之人</div>
+    <p class="pay-hint">12 道题已答完，结果已生成<br>解锁完整人格报告 + 省钱建议</p>
+    <div class="price">0.66<span> 元</span></div>
+    <p class="pay-hint">微信扫码支付后，点击下方按钮解锁</p>
+    <img class="qr" id="payqr" src="pay_qr.png" alt="微信收款码" onerror="document.getElementById('payqr').style.display='none';document.getElementById('qrfallback').style.display='flex';">
+    <div class="qr-fallback" id="qrfallback" style="display:none">收款码待配置<br>（微信搜索「作者昵称」转账 0.66 元）</div>
+    <button class="unlock-btn" onclick="unlock()">我已支付 0.66 元，解锁结果</button>
+    <p class="tip">支付后凭截图私信作者，可加送一份「2026 省钱清单」</p>
+  </div>
 </div>
 
 <!-- 结果 -->
@@ -97,17 +122,24 @@ function render(){
  const opts=document.getElementById('opts');opts.innerHTML='';
  q.o.forEach(([txt,key])=>{const d=document.createElement('div');d.className='opt';d.textContent=txt;d.onclick=()=>{score[key]=(score[key]||0)+1;cur++;if(cur<Q.length)render();else show();};opts.appendChild(d);});
 }
+let pendingResult=null;
 function show(){
  document.getElementById('quiz').classList.add('hidden');
- document.getElementById('result').classList.remove('hidden');
  let best=Object.keys(score).reduce((a,b)=>score[a]>=score[b]?a:b,Object.keys(score)[0]);
  if(!R[best])best='wei';
- const r=R[best];
+ pendingResult=R[best];
+ document.getElementById('locktag').textContent=pendingResult.tag;
+ document.getElementById('paywall').classList.remove('hidden');
+}
+function unlock(){
+ document.getElementById('paywall').classList.add('hidden');
+ const r=pendingResult||R['wei'];
  document.getElementById('rtag').textContent=r.tag;
  document.getElementById('rtagcn').textContent=r.cn;
  document.getElementById('rdesc').textContent=r.desc;
  const sc=Object.entries(score).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([k,v])=>R[k]?R[k].tag+' '+v+'票':'').filter(Boolean).join(' · ');
  document.getElementById('rscore').textContent='你的消费画像：'+sc;
+ document.getElementById('result').classList.remove('hidden');
 }
 function copyResult(){
  const r=R[document.getElementById('rtag').textContent==='钱全进胃之人'?'wei':document.getElementById('rtag').textContent==='败家玩意'?'bai':document.getElementById('rtag').textContent==='社交淡人'?'cun':document.getElementById('rtag').textContent==='毛边人'?'she':document.getElementById('rtag').textContent==='走地鸡'?'zou':document.getElementById('rtag').textContent==='大器快成者'?'xue':'sheng'];
