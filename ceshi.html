@@ -123,12 +123,14 @@ function render(){
  q.o.forEach(([txt,key])=>{const d=document.createElement('div');d.className='opt';d.textContent=txt;d.onclick=()=>{score[key]=(score[key]||0)+1;cur++;if(cur<Q.length)render();else show();};opts.appendChild(d);});
 }
 let pendingResult=null;
+const FREE=true; // 0元体验：直接解锁；改成 false 恢复0.66元付费墙
 function show(){
  document.getElementById('quiz').classList.add('hidden');
  let best=Object.keys(score).reduce((a,b)=>score[a]>=score[b]?a:b,Object.keys(score)[0]);
  if(!R[best])best='wei';
  pendingResult=R[best];
  document.getElementById('locktag').textContent=pendingResult.tag;
+ if(FREE){ unlock(); return; }
  document.getElementById('paywall').classList.remove('hidden');
 }
 function unlock(){
