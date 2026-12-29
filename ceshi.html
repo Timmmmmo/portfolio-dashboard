@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>2026 消费人格测试：钱都花哪了？</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:-apple-system,'PingFang SC','Microsoft YaHei',sans-serif}
+body{background:linear-gradient(160deg,#1a1a2e 0%,#16213e 60%,#0f3460 100%);min-height:100vh;display:flex;align-items:center;justify-content:center;color:#eee}
+.wrap{width:100%;max-width:520px;padding:20px;min-height:100vh;display:flex;flex-direction:column;justify-content:center}
+.hidden{display:none!important}
+.card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:20px;padding:28px 24px;backdrop-filter:blur(10px)}
+h1{font-size:26px;font-weight:800;text-align:center;background:linear-gradient(90deg,#ffd166,#ff8fa3,#ffd166);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
+.sub{text-align:center;color:#a8b3c7;font-size:14px;margin-bottom:24px;line-height:1.6}
+.start-btn{width:100%;padding:15px;border:none;border-radius:14px;background:linear-gradient(90deg,#ff6b6b,#ff8fa3);color:#fff;font-size:17px;font-weight:700;cursor:pointer;margin-top:16px}
+.start-btn:active{transform:scale(.97)}
+.q{font-size:19px;font-weight:700;line-height:1.6;margin-bottom:22px;min-height:56px}
+.q-num{color:#ff8fa3;font-size:13px;font-weight:600;margin-bottom:8px}
+.opts{display:flex;flex-direction:column;gap:11px}
+.opt{padding:14px 16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:13px;font-size:15px;cursor:pointer;transition:.15s;line-height:1.5}
+.opt:active{background:rgba(255,143,163,.3);border-color:#ff8fa3}
+.prog{height:4px;background:rgba(255,255,255,.12);border-radius:2px;margin-bottom:24px;overflow:hidden}
+.prog-bar{height:100%;background:linear-gradient(90deg,#ffd166,#ff8fa3);border-radius:2px;transition:width .3s}
+.result{text-align:center}
+.tag{font-size:40px;font-weight:900;margin:14px 0 6px;background:linear-gradient(90deg,#ffd166,#ff6b6b);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.tag-cn{font-size:15px;color:#a8b3c7;margin-bottom:22px}
+.desc{background:rgba(255,255,255,.06);border-left:4px solid #ff8fa3;border-radius:10px;padding:14px 16px;font-size:14.5px;line-height:1.8;text-align:left;color:#dfe6f0;margin-bottom:22px}
+.score-line{font-size:13px;color:#a8b3c7;text-align:left;margin:0 0 18px;line-height:1.8}
+.share-btn{width:100%;padding:15px;border:none;border-radius:14px;background:linear-gradient(90deg,#ffd166,#ff8fa3);color:#1a1a2e;font-size:16px;font-weight:800;cursor:pointer}
+.tip{font-size:12px;color:#6b7688;text-align:center;margin-top:14px;line-height:1.6}
+.loading{text-align:center;color:#ff8fa3;font-size:18px;font-weight:700;margin:40px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<!-- 首页 -->
+<div id="home" class="card">
+  <h1>2026 消费人格测试</h1>
+  <p class="sub">钱花在哪，生活就在哪。<br>测测你这一年的「消费人格」——<br>是钱全进胃之人，还是败家玩意？</p>
+  <button class="start-btn" onclick="start()">开始测试（12题 · 约2分钟）</button>
+  <p class="tip">仅供娱乐 · 不涉及任何消费数据</p>
+</div>
+
+<!-- 答题 -->
+<div id="quiz" class="card hidden">
+  <div class="prog"><div class="prog-bar" id="bar"></div></div>
+  <div class="q-num" id="qnum">1 / 12</div>
+  <div class="q" id="q"></div>
+  <div class="opts" id="opts"></div>
+</div>
+
+<!-- 结果 -->
+<div id="result" class="card hidden">
+  <div class="result">
+    <div class="tag" id="rtag"></div>
+    <div class="tag-cn" id="rtagcn"></div>
+    <div class="desc" id="rdesc"></div>
+    <div class="score-line" id="rscore"></div>
+    <button class="share-btn" onclick="copyResult()">复制我的结果，去晒一下</button>
+    <p class="tip">复制后粘贴到小红书/朋友圈，截图结果页也行</p>
+  </div>
+</div>
+
+</div>
+<script>
+const Q=[
+ {t:"月初工资到账，你第一反应是？",o:[["先还花呗/信用卡","bai"],["存一半再说","cun"],["点顿好的犒劳自己","wei"],["看机票/酒店，想出去玩","zou"]]},
+ {t:"周末最常做的事是？",o:[["点外卖躺一天","wei"],["去逛街/探店","bai"],["看书/上课/学东西","xue"],["在家省钱不出门","cun"]]},
+ {t:"点外卖时你通常？",o:[["满减凑单，凑到最大优惠","cun"],["想吃啥点啥，不看价","wei"],["先看优惠券再用","sheng"],["跟朋友拼单/拼团","she"]]},
+ {t:"看到喜欢的爱豆周边/新品，你会？",o:[["立刻买，千金难买我开心","bai"],["加购物车等降价","sheng"],["只买限量款","she"],["看看就好，不买","cun"]]},
+ {t:"你衣柜里最多的东西是？",o:[["黑白色基础款，能穿就行","cun"],["网红同款，追潮流","she"],["设计款/小众品牌","bai"],["运动休闲，舒服为主","wei"]]},
+ {t:"双十一/大促你主要买？",o:[["囤纸巾洗衣液日用品","cun"],["化妆品/护肤品","bai"],["数码产品/游戏","she"],["食品零食","wei"]]},
+ {t:"旅游时你的消费观是？",o:[["穷游，住青旅挤公交","cun"],["吃住都往好的来","wei"],["拍照打卡买纪念品","she"],["体验项目，钱花体验上","zou"]]},
+ {t:"你的钱最容易花在？",o:[["吃吃喝喝","wei"],["美妆服饰","bai"],["学习提升/知识付费","xue"],["旅行/看演出","zou"]]},
+ {t:"月底看账单，你的心情是？",o:[["「钱都花哪了？？？」","bai"],["「至少我存了点」","cun"],["「吃进肚子不亏」","wei"],["「花得值，体验无价」","zou"]]},
+ {t:"朋友约你花钱去玩，你？",o:[["去，但心里算着钱","cun"],["去，开心最重要","bai"],["只去免费的/宅家","sheng"],["看是什么活动再定","xue"]]},
+ {t:"你更认同哪句？",o:[["钱是省出来的","cun"],["钱是挣出来的","xue"],["钱是花出来的","bai"],["钱要花在刀刃上","sheng"]]},
+ {t:"今年最大的消费决策是？",o:[["换了新手机/电脑","she"],["报班/买课投资自己","xue"],["旅行/体验","zou"],["没啥大件，都在吃","wei"]]}
+];
+const R={
+ wei:{tag:"钱全进胃之人",cn:"吃货型消费人格",desc:"你的钱基本都进了肚子。外卖、探店、深夜烧烤，吃是生活的最高优先级。朋友都劝你「吃进肚子不亏」，你也很认同——毕竟美食是唯一不会背叛你的快乐。2026 年你最大的成就是：探索了全城最好吃的三家店，顺便胖了 X 斤。"},
+ bai:{tag:"败家玩意",cn:"悦己型消费人格",desc:"你花钱主打一个「千金难买我开心」。美妆、服饰、爱豆周边，看上就买，月底必喊「钱都花哪了」。但你其实活得很快乐——钱只是换了一种方式陪着你，消费本身就是你的多巴胺来源。2026 年请你继续保持：开心最贵，但也最值。"},
+ cun:{tag:"社交淡人",cn:"低耗型消费人格",desc:"你是那种「耳机一戴，世界就剩我这一桌」的人。能省则省，存钱是你的安全感。外卖凑满减、购物车等降价、双十一囤一年日用品——你精打细算的样子，像极了会过日子的小当家。2026 年你的账户余额，是朋友圈里最让人安心的存在。"},
+ she:{tag:"毛边人",cn:"个性型消费人格",desc:"你保留个性，不愿被磨平。限量款、小众品牌、设计感单品——你买东西不看性价比，看「合不合眼缘」。在人人追求「爆款」的时代，你坚持「我不要别人都有的」。2026 年你的购物车，就是你的审美宣言。"},
+ zou:{tag:"走地鸡",cn:"体验型消费人格",desc:"你的人生由一张张车票机票串起来。钱花在体验上：旅行、看演出、潜水、滑雪。你相信「钱不是花掉了，是变成了回忆」。2026 年你走过的城市，比大多数人看过的风景都多。下一站，去哪里？"},
+ xue:{tag:"大器快成者",cn:"投资型消费人格",desc:"你认准一件事就边学边做。报班、买课、知识付费，你愿意为「未来的自己」花钱。朋友说你抠门，只有你知道：你是在给五年后的自己攒底气。2026 年你买的最值的东西，是那个让你打开新世界的课程。"},
+ sheng:{tag:"囤货仓鼠",cn:"薅羊毛型消费人格",desc:"你是优惠券猎人，满减数学家。购物车里的东西永远在「等降价」，双十一算满减能算半小时。你薅过的羊毛，够织一件毛衣。朋友都说你会过日子，只有你知道：省下的每一块，都是你对抗通胀的小胜利。"}
+};
+const MAX=[["wei","wei"],["bai","bai"],["cun","cun"],["she","she"],["zou","zou"],["xue","xue"],["sheng","sheng"]];
+let cur=0,score={};
+function start(){document.getElementById('home').classList.add('hidden');document.getElementById('quiz').classList.remove('hidden');render();}
+function render(){
+ const q=Q[cur];document.getElementById('qnum').textContent=(cur+1)+' / '+Q.length;
+ document.getElementById('bar').style.width=((cur)/Q.length*100)+'%';
+ document.getElementById('q').textContent=q.t;
+ const opts=document.getElementById('opts');opts.innerHTML='';
+ q.o.forEach(([txt,key])=>{const d=document.createElement('div');d.className='opt';d.textContent=txt;d.onclick=()=>{score[key]=(score[key]||0)+1;cur++;if(cur<Q.length)render();else show();};opts.appendChild(d);});
+}
+function show(){
+ document.getElementById('quiz').classList.add('hidden');
+ document.getElementById('result').classList.remove('hidden');
+ let best=Object.keys(score).reduce((a,b)=>score[a]>=score[b]?a:b,Object.keys(score)[0]);
+ if(!R[best])best='wei';
+ const r=R[best];
+ document.getElementById('rtag').textContent=r.tag;
+ document.getElementById('rtagcn').textContent=r.cn;
+ document.getElementById('rdesc').textContent=r.desc;
+ const sc=Object.entries(score).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([k,v])=>R[k]?R[k].tag+' '+v+'票':'').filter(Boolean).join(' · ');
+ document.getElementById('rscore').textContent='你的消费画像：'+sc;
+}
+function copyResult(){
+ const r=R[document.getElementById('rtag').textContent==='钱全进胃之人'?'wei':document.getElementById('rtag').textContent==='败家玩意'?'bai':document.getElementById('rtag').textContent==='社交淡人'?'cun':document.getElementById('rtag').textContent==='毛边人'?'she':document.getElementById('rtag').textContent==='走地鸡'?'zou':document.getElementById('rtag').textContent==='大器快成者'?'xue':'sheng'];
+ const txt='我的2026消费人格：'+document.getElementById('rtag').textContent+'（'+document.getElementById('rtagcn').textContent+'）\n'+document.getElementById('rdesc').textContent+'\n测测你的：'+location.href;
+ if(navigator.clipboard)navigator.clipboard.writeText(txt).then(()=>alert('已复制，快去晒！'));
+ else{const ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove();alert('已复制，快去晒！');}
+}
+</script>
+</body>
+</html>
