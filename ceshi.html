@@ -175,7 +175,7 @@ const BADGES={
  sheng:["🐹 优惠券猎人","🛒 等降价","💪 薅羊毛大师"]
 };
 let cur=0,score={};
-function start(){document.getElementById('home').classList.add('hidden');document.getElementById('quiz').classList.remove('hidden');render();}
+function start(){if(window.umami)umami.track('quiz_start');document.getElementById('home').classList.add('hidden');document.getElementById('quiz').classList.remove('hidden');render();}
 function render(){
  const q=Q[cur];document.getElementById('qnum').textContent=(cur+1)+' / '+Q.length;
  document.getElementById('bar').style.width=((cur)/Q.length*100)+'%';
@@ -198,6 +198,7 @@ function unlock(){
  document.getElementById('paywall').classList.add('hidden');
  const r=pendingResult||R['wei'];
  const k=Object.keys(R).find(x=>R[x]===r)||'wei';
+ if(window.umami)umami.track('quiz_complete',{tag:r.tag,cn:r.cn});
  document.getElementById('rimg').src=r.img;
  document.getElementById('rtag').textContent=r.tag;
  document.getElementById('rtagcn').textContent=r.cn;
