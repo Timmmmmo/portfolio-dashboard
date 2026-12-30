@@ -52,6 +52,23 @@ h1{font-size:30px;font-weight:900;text-align:center;background:linear-gradient(9
 .unlock-btn:active{transform:scale(.97)}
 @keyframes confetti{0%{transform:translateY(0) rotate(0);opacity:1}100%{transform:translateY(120px) rotate(720deg);opacity:0}}
 .confetti{position:fixed;top:40%;width:8px;height:14px;z-index:2;pointer-events:none;animation:confetti 1.6s ease-out forwards}
+.badges{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 0 18px}
+.badge{background:linear-gradient(90deg,#fff0f5,#f3e8ff);border:1px solid #ffc9e0;color:#c75b8f;font-size:13px;font-weight:700;padding:6px 12px;border-radius:20px}
+.score-box{background:#f7f4fc;border-radius:14px;padding:14px 16px;margin-bottom:18px;text-align:left}
+.score-title{font-size:13px;font-weight:800;color:#8a6abf;margin-bottom:10px}
+.bar-row{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.bar-name{font-size:12.5px;font-weight:700;color:#55557a;width:88px;flex-shrink:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar-track{flex:1;height:14px;background:#eee6f5;border-radius:8px;overflow:hidden}
+.bar-fill{height:100%;border-radius:8px;background:linear-gradient(90deg,#ff5f8f,#b06bff);transition:width .6s}
+.bar-pct{font-size:12px;font-weight:700;color:#9a9ab8;width:40px;text-align:right;flex-shrink:0}
+.share-modal{position:fixed;inset:0;background:rgba(30,20,50,.55);z-index:50;display:none;align-items:center;justify-content:center;padding:20px}
+.share-modal.show{display:flex}
+.share-card{background:#fff;border-radius:22px;padding:18px;max-width:340px;width:100%;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.share-card img{width:100%;border-radius:16px;display:block;margin-bottom:4px}
+.share-card-actions{display:flex;gap:10px;margin-top:14px}
+.share-card-actions button{flex:1;padding:12px;border:none;border-radius:14px;font-weight:800;font-size:14px;cursor:pointer}
+.share-dl{background:linear-gradient(90deg,#ff5f8f,#b06bff);color:#fff}
+.share-close{background:#f0e8f5;color:#8a6abf}
 </style>
 </head>
 <body>
@@ -93,17 +110,32 @@ h1{font-size:30px;font-weight:900;text-align:center;background:linear-gradient(9
   </div>
 </div>
 
-<!-- 结果 -->
+<!-- 结果（图文并茂） -->
 <div id="result" class="card hidden">
   <div class="result">
     <img class="res-img" id="rimg" alt="人格Q版卡">
     <div class="tag" id="rtag"></div>
     <div class="tag-cn" id="rtagcn"></div>
+    <div class="badges" id="rbadges"></div>
     <div class="desc" id="rdesc"></div>
-    <div class="score-line" id="rscore"></div>
-    <button class="share-btn" onclick="copyResult()">复制我的结果，去晒一下 🎉</button>
+    <div class="score-box">
+      <div class="score-title">📊 你的消费画像（12题占比）</div>
+      <div id="rbars"></div>
+    </div>
+    <button class="share-btn" onclick="genCard()">生成分享卡片 🎉</button>
     <button class="again-btn" onclick="location.reload()">再测一次 🔄</button>
-    <p class="tip">复制后粘贴到小红书/朋友圈，截图结果页也行</p>
+    <p class="tip">生成后长按图片保存/截图，晒到小红书或朋友圈</p>
+  </div>
+</div>
+
+<!-- 分享卡片弹窗 -->
+<div class="share-modal" id="sharemodal" onclick="if(event.target===this)closeShare()">
+  <div class="share-card">
+    <img id="shareimg" alt="分享卡片">
+    <div class="share-card-actions">
+      <button class="share-dl" onclick="dlCard()">保存图片 ⬇️</button>
+      <button class="share-close" onclick="closeShare()">关闭</button>
+    </div>
   </div>
 </div>
 
@@ -132,6 +164,15 @@ const R={
  xue:{tag:"大器快成者",cn:"投资型消费人格",img:"chibi/xue.jpg",desc:"你认准一件事就边学边做。报班、买课、知识付费，你愿意为「未来的自己」花钱。朋友说你抠门，只有你知道：你是在给五年后的自己攒底气。2026 年你买的最值的东西，是那个让你打开新世界的课程。"},
  sheng:{tag:"囤货仓鼠",cn:"薅羊毛型消费人格",img:"chibi/sheng.jpg",desc:"你是优惠券猎人，满减数学家。购物车里的东西永远在「等降价」，双十一算满减能算半小时。你薅过的羊毛，够织一件毛衣。朋友都说你会过日子，只有你知道：省下的每一块，都是你对抗通胀的小胜利。"}
 };
+const BADGES={
+ wei:["🍜 吃货雷达","😋 快乐源泉","🤑 钱包守不住"],
+ bai:["💄 悦己主义","🛍️ 冲动消费","✨ 多巴胺选手"],
+ cun:["🎧 低耗模式","🏦 攒钱小能手","🧮 满减数学家"],
+ she:["🎨 个性审美","⭐ 限量收藏家","🧢 不撞款"],
+ zou:["✈️ 体验至上","🎒 说走就走","🌍 足迹收藏家"],
+ xue:["📚 知识付费","🎯 长期主义","🧠 自我投资"],
+ sheng:["🐹 优惠券猎人","🛒 等降价","💪 薅羊毛大师"]
+};
 let cur=0,score={};
 function start(){document.getElementById('home').classList.add('hidden');document.getElementById('quiz').classList.remove('hidden');render();}
 function render(){
@@ -155,15 +196,78 @@ function show(){
 function unlock(){
  document.getElementById('paywall').classList.add('hidden');
  const r=pendingResult||R['wei'];
+ const k=Object.keys(R).find(x=>R[x]===r)||'wei';
  document.getElementById('rimg').src=r.img;
  document.getElementById('rtag').textContent=r.tag;
  document.getElementById('rtagcn').textContent=r.cn;
  document.getElementById('rdesc').textContent=r.desc;
- const sc=Object.entries(score).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([k,v])=>R[k]?R[k].tag+' '+v+'票':'').filter(Boolean).join(' · ');
- document.getElementById('rscore').textContent='你的消费画像：'+sc;
+ // 徽章
+ const bd=document.getElementById('rbadges');bd.innerHTML='';
+ (BADGES[k]||[]).forEach(t=>{const s=document.createElement('span');s.className='badge';s.textContent=t;bd.appendChild(s);});
+ // 画像占比条形图
+ const sc=Object.entries(score).sort((a,b)=>b[1]-a[1]).slice(0,4);
+ const bars=document.getElementById('rbars');bars.innerHTML='';
+ const tot=Object.values(score).reduce((a,b)=>a+b,0)||1;
+ sc.forEach(([key,v])=>{const rk=R[key]||{tag:key};const pct=Math.round(v/tot*100);
+  const row=document.createElement('div');row.className='bar-row';
+  row.innerHTML='<div class="bar-name">'+rk.tag+'</div><div class="bar-track"><div class="bar-fill" style="width:0%"></div></div><div class="bar-pct">'+pct+'%</div>';
+  bars.appendChild(row);setTimeout(()=>row.querySelector('.bar-fill').style.width=pct+'%',50);});
  document.getElementById('result').classList.remove('hidden');
  confetti();
 }
+// 生成分享卡片（canvas 合成 Q版图+人格名+描述+网址）
+let cardData=null;
+function genCard(){
+ const r=pendingResult||R['wei'];
+ const k=Object.keys(R).find(x=>R[x]===r)||'wei';
+ const cv=document.createElement('canvas');cv.width=750;cv.height=1000;
+ const ctx=cv.getContext('2d');
+ // 背景渐变
+ const g=ctx.createLinearGradient(0,0,750,1000);g.addColorStop(0,'#ffe3ee');g.addColorStop(.5,'#f3e3ff');g.addColorStop(1,'#dcecff');
+ ctx.fillStyle=g;ctx.fillRect(0,0,750,1000);
+ // 装饰圆点
+ ctx.globalAlpha=.35;
+ ctx.fillStyle='#ffb3d9';ctx.beginPath();ctx.arc(60,80,50,0,7);ctx.fill();
+ ctx.fillStyle='#b3d9ff';ctx.beginPath();ctx.arc(700,920,60,0,7);ctx.fill();
+ ctx.fillStyle='#ffd166';ctx.beginPath();ctx.arc(680,120,28,0,7);ctx.fill();
+ ctx.globalAlpha=1;
+ // 标题
+ ctx.fillStyle='#8a6abf';ctx.font='bold 30px "PingFang SC","Microsoft YaHei",sans-serif';ctx.textAlign='center';
+ ctx.fillText('2026 消费人格测试',375,70);
+ ctx.fillStyle='#c75b8f';ctx.font='16px "PingFang SC",sans-serif';ctx.fillText('钱花在哪，生活就在哪',375,104);
+ // Q版图（圆角）
+ const img=new Image();img.crossOrigin='anonymous';img.src=r.img;
+ img.onload=()=>{drawCard(ctx,img,r,k);};
+ img.onerror=()=>{drawCard(ctx,null,r,k);};
+}
+function drawCard(ctx,img,r,k){
+ const cw=460,ch=560,cx=(750-cw)/2,cy=130;
+ // 卡片底
+ ctx.fillStyle='#fff';roundRect(ctx,cx-6,cy-6,cw+12,ch+12,30);ctx.fill();
+ ctx.strokeStyle='rgba(255,159,196,.6)';ctx.lineWidth=3;roundRect(ctx,cx-6,cy-6,cw+12,ch+12,30);ctx.stroke();
+ if(img){ctx.save();ctx.beginPath();roundRect(ctx,cx,cy,cw,ch,24);ctx.clip();ctx.drawImage(img,cx,cy,cw,ch);ctx.restore();}
+ // 人格名
+ ctx.fillStyle='#ff5f8f';ctx.font='bold 46px "PingFang SC",sans-serif';ctx.textAlign='center';
+ ctx.fillText(r.tag,375,745);
+ ctx.fillStyle='#9a9ab8';ctx.font='20px "PingFang SC",sans-serif';
+ ctx.fillText(r.cn,375,782);
+ // 徽章
+ ctx.font='17px "PingFang SC",sans-serif';const bd=BADGES[k]||[];
+ let bx=375-(bd.length*70)+ (bd.length>1?10:0);bd.forEach((t,i)=>{ctx.fillStyle='#f3e8ff';roundRect(ctx,bx+i*140-65,808,130,34,17);ctx.fill();ctx.fillStyle='#c75b8f';ctx.fillText(t,375+(i-(bd.length-1)/2)*140,832);});
+ // 描述（换行）
+ ctx.fillStyle='#55557a';ctx.font='18px "PingFang SC",sans-serif';ctx.textAlign='left';
+ const lines=wrapText(ctx,r.desc,560);let ly=880;lines.slice(0,4).forEach(l=>{ctx.fillText(l,95,ly);ly+=28;});
+ // 网址
+ ctx.fillStyle='#8a6abf';ctx.font='bold 15px "PingFang SC",sans-serif';ctx.textAlign='center';
+ ctx.fillText('测测你的：timmmmmo.github.io/portfolio-dashboard/ceshi.html',375,978);
+ cardData=cv.toDataURL('image/jpeg',0.92);
+ document.getElementById('shareimg').src=cardData;
+ document.getElementById('sharemodal').classList.add('show');
+}
+function roundRect(ctx,x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();}
+function wrapText(ctx,text,maxW){const words=text.split('');const lines=[];let line='';words.forEach(c=>{const test=line+c;if(ctx.measureText(test).width>maxW&&line){lines.push(line);line=c;}else{line=test;}});if(line)lines.push(line);return lines;}
+function dlCard(){if(!cardData)return;const a=document.createElement('a');a.href=cardData;a.download='我的消费人格_'+((pendingResult||R['wei']).tag)+'.jpg';document.body.appendChild(a);a.click();a.remove();}
+function closeShare(){document.getElementById('sharemodal').classList.remove('show');}
 function confetti(){
  const colors=['#ff5f8f','#b06bff','#ffd166','#4d9fff','#7ee8a2'];
  for(let i=0;i<28;i++){const c=document.createElement('div');c.className='confetti';c.style.left=Math.random()*100+'vw';c.style.background=colors[Math.floor(Math.random()*colors.length)];c.style.animationDelay=(Math.random()*.4)+'s';document.body.appendChild(c);setTimeout(()=>c.remove(),2200);}
