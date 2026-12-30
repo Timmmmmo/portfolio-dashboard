@@ -218,7 +218,8 @@ function unlock(){
 // 生成分享卡片（canvas 合成 Q版图+人格名+描述+网址）
 let cardData=null;
 function genCard(){
- const r=pendingResult||R['wei'];
+ const curTag=document.getElementById('rtag').textContent;
+ const r=Object.keys(R).find(x=>R[x].tag===curTag)||pendingResult||R['wei'];
  const k=Object.keys(R).find(x=>R[x]===r)||'wei';
  const cv=document.createElement('canvas');cv.width=750;cv.height=1000;
  const ctx=cv.getContext('2d');
@@ -236,9 +237,16 @@ function genCard(){
  ctx.fillText('2026 消费人格测试',375,70);
  ctx.fillStyle='#c75b8f';ctx.font='16px "PingFang SC",sans-serif';ctx.fillText('钱花在哪，生活就在哪',375,104);
  // Q版图（圆角）
- const img=new Image();img.crossOrigin='anonymous';img.src=r.img;
- img.onload=()=>{drawCard(ctx,img,r,k);};
- img.onerror=()=>{drawCard(ctx,null,r,k);};
+ const img=new Image();img.crossOrigin='anonymous';
+ img.onload=()=>{try{drawCard(ctx,img,r,k);}catch(e){fallbackCard(r);}};
+ img.onerror=()=>{fallbackCard(r);};
+ img.src=r.img;
+}
+function fallbackCard(r){
+ // 兜底：直接用原Q版图（不合成），至少图文并茂可晒
+ cardData=r.img;
+ document.getElementById('shareimg').src=r.img;
+ document.getElementById('sharemodal').classList.add('show');
 }
 function drawCard(ctx,img,r,k){
  const cw=460,ch=560,cx=(750-cw)/2,cy=130;
