@@ -219,8 +219,8 @@ function unlock(){
 let cardData=null;
 function genCard(){
  const curTag=document.getElementById('rtag').textContent;
- const r=Object.keys(R).find(x=>R[x].tag===curTag)||pendingResult||R['wei'];
- const k=Object.keys(R).find(x=>R[x]===r)||'wei';
+ const k=Object.keys(R).find(x=>R[x].tag===curTag)||Object.keys(R).find(x=>R[x]===pendingResult)||'wei';
+ const r=R[k]||pendingResult||R['wei'];
  const cv=document.createElement('canvas');cv.width=750;cv.height=1000;
  const ctx=cv.getContext('2d');
  // 背景渐变
