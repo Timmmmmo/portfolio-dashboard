@@ -238,7 +238,7 @@ function genCard(){
  ctx.fillStyle='#c75b8f';ctx.font='16px "PingFang SC",sans-serif';ctx.fillText('钱花在哪，生活就在哪',375,104);
  // Q版图（圆角）
  const img=new Image();img.crossOrigin='anonymous';
- img.onload=()=>{try{drawCard(ctx,img,r,k);}catch(e){fallbackCard(r);}};
+ img.onload=()=>{try{drawCard(ctx,img,r,k,cv);}catch(e){fallbackCard(r);}};
  img.onerror=()=>{fallbackCard(r);};
  img.src=r.img;
 }
@@ -248,7 +248,7 @@ function fallbackCard(r){
  document.getElementById('shareimg').src=r.img;
  document.getElementById('sharemodal').classList.add('show');
 }
-function drawCard(ctx,img,r,k){
+function drawCard(ctx,img,r,k,cv){
  const cw=460,ch=560,cx=(750-cw)/2,cy=130;
  // 卡片底
  ctx.fillStyle='#fff';roundRect(ctx,cx-6,cy-6,cw+12,ch+12,30);ctx.fill();
