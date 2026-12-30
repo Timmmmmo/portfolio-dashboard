@@ -221,11 +221,11 @@ function genCard(){
  const curTag=document.getElementById('rtag').textContent;
  const k=Object.keys(R).find(x=>R[x].tag===curTag)||Object.keys(R).find(x=>R[x]===pendingResult)||'wei';
  const r=R[k]||pendingResult||R['wei'];
- const cv=document.createElement('canvas');cv.width=750;cv.height=1000;
+ const cv=document.createElement('canvas');cv.width=750;cv.height=1120;
  const ctx=cv.getContext('2d');
  // 背景渐变
- const g=ctx.createLinearGradient(0,0,750,1000);g.addColorStop(0,'#ffe3ee');g.addColorStop(.5,'#f3e3ff');g.addColorStop(1,'#dcecff');
- ctx.fillStyle=g;ctx.fillRect(0,0,750,1000);
+ const g=ctx.createLinearGradient(0,0,750,1120);g.addColorStop(0,'#ffe3ee');g.addColorStop(.5,'#f3e3ff');g.addColorStop(1,'#dcecff');
+ ctx.fillStyle=g;ctx.fillRect(0,0,750,1120);
  // 装饰圆点
  ctx.globalAlpha=.35;
  ctx.fillStyle='#ffb3d9';ctx.beginPath();ctx.arc(60,80,50,0,7);ctx.fill();
@@ -249,25 +249,39 @@ function fallbackCard(r){
  document.getElementById('sharemodal').classList.add('show');
 }
 function drawCard(ctx,img,r,k,cv){
- const cw=460,ch=560,cx=(750-cw)/2,cy=130;
+ const cw=460,ch=540,cx=(750-cw)/2,cy=120;
  // 卡片底
  ctx.fillStyle='#fff';roundRect(ctx,cx-6,cy-6,cw+12,ch+12,30);ctx.fill();
  ctx.strokeStyle='rgba(255,159,196,.6)';ctx.lineWidth=3;roundRect(ctx,cx-6,cy-6,cw+12,ch+12,30);ctx.stroke();
  if(img){ctx.save();ctx.beginPath();roundRect(ctx,cx,cy,cw,ch,24);ctx.clip();ctx.drawImage(img,cx,cy,cw,ch);ctx.restore();}
  // 人格名
  ctx.fillStyle='#ff5f8f';ctx.font='bold 46px "PingFang SC",sans-serif';ctx.textAlign='center';
- ctx.fillText(r.tag,375,745);
+ ctx.fillText(r.tag,375,700);
  ctx.fillStyle='#9a9ab8';ctx.font='20px "PingFang SC",sans-serif';
- ctx.fillText(r.cn,375,782);
+ ctx.fillText(r.cn,375,735);
  // 徽章
  ctx.font='17px "PingFang SC",sans-serif';const bd=BADGES[k]||[];
- let bx=375-(bd.length*70)+ (bd.length>1?10:0);bd.forEach((t,i)=>{ctx.fillStyle='#f3e8ff';roundRect(ctx,bx+i*140-65,808,130,34,17);ctx.fill();ctx.fillStyle='#c75b8f';ctx.fillText(t,375+(i-(bd.length-1)/2)*140,832);});
+ bd.forEach((t,i)=>{ctx.fillStyle='#f3e8ff';roundRect(ctx,375+(i-(bd.length-1)/2)*140-65,758,130,34,17);ctx.fill();ctx.fillStyle='#c75b8f';ctx.fillText(t,375+(i-(bd.length-1)/2)*140,782);});
  // 描述（换行）
  ctx.fillStyle='#55557a';ctx.font='18px "PingFang SC",sans-serif';ctx.textAlign='left';
- const lines=wrapText(ctx,r.desc,560);let ly=880;lines.slice(0,4).forEach(l=>{ctx.fillText(l,95,ly);ly+=28;});
- // 网址
- ctx.fillStyle='#8a6abf';ctx.font='bold 15px "PingFang SC",sans-serif';ctx.textAlign='center';
- ctx.fillText('测测你的：timmmmmo.github.io/portfolio-dashboard/ceshi.html',375,978);
+ const lines=wrapText(ctx,r.desc,560);let ly=825;lines.slice(0,4).forEach(l=>{ctx.fillText(l,95,ly);ly+=28;});
+ // 二维码（长按/扫码进入，不显示网址）
+ const qr=new Image();qr.onload=()=>{
+   ctx.fillStyle='#fff';roundRect(ctx,375-62,940,124,124,18);ctx.fill();
+   ctx.strokeStyle='#eee0f0';ctx.lineWidth=2;roundRect(ctx,375-62,940,124,124,18);ctx.stroke();
+   ctx.drawImage(qr,375-52,948,104,104);
+   ctx.fillStyle='#8a6abf';ctx.font='bold 16px "PingFang SC",sans-serif';ctx.textAlign='center';
+   ctx.fillText('长按 / 扫码 · 测测你的',375,1092);
+   finishCard(cv);
+ };
+ qr.onerror=()=>{
+   ctx.fillStyle='#8a6abf';ctx.font='bold 15px "PingFang SC",sans-serif';ctx.textAlign='center';
+   ctx.fillText('测测你的消费人格',375,1000);
+   finishCard(cv);
+ };
+ qr.src='chibi/qr_test.png';
+}
+function finishCard(cv){
  cardData=cv.toDataURL('image/jpeg',0.92);
  document.getElementById('shareimg').src=cardData;
  document.getElementById('sharemodal').classList.add('show');
