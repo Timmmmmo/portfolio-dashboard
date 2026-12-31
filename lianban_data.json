@@ -1,28 +1,80 @@
 {
-  "update_time": "2026-12-31 02:53",
-  "days": 4,
+  "update_time": "2026-12-31 15:00",
+  "days": 8,
   "data": {
-    "2026-11-24": {
+    "2026-10-22": {
       "stocks": [
         {
-          "code": "sh605255",
-          "name": "天普股份",
+          "code": "sh603330",
+          "name": "天洋新材",
           "streak": 2,
           "sector": "主板",
-          "chg": 13.11
+          "chg": 11.0
         }
       ],
       "count": 1,
       "max_streak": 2
     },
-    "2026-12-08": {
+    "2026-10-23": {
       "stocks": [
         {
-          "code": "sz001306",
-          "name": "夏厦精密",
+          "code": "sh603528",
+          "name": "多伦科技",
           "streak": 2,
           "sector": "主板",
-          "chg": 10.07
+          "chg": 14.81
+        }
+      ],
+      "count": 1,
+      "max_streak": 2
+    },
+    "2026-10-27": {
+      "stocks": [
+        {
+          "code": "sh605333",
+          "name": "沪光股份",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 11.1
+        }
+      ],
+      "count": 1,
+      "max_streak": 2
+    },
+    "2026-11-10": {
+      "stocks": [
+        {
+          "code": "sh600892",
+          "name": "大晟文化",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 13.36
+        }
+      ],
+      "count": 1,
+      "max_streak": 2
+    },
+    "2026-11-23": {
+      "stocks": [
+        {
+          "code": "sh603004",
+          "name": "鼎龙科技",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 11.33
+        }
+      ],
+      "count": 1,
+      "max_streak": 2
+    },
+    "2026-11-30": {
+      "stocks": [
+        {
+          "code": "sz002931",
+          "name": "锋龙股份",
+          "streak": 2,
+          "sector": "主板",
+          "chg": 14.02
         }
       ],
       "count": 1,
@@ -31,31 +83,24 @@
     "2026-12-09": {
       "stocks": [
         {
-          "code": "sz002467",
-          "name": "二六三",
+          "code": "sh603360",
+          "name": "ST百傲",
           "streak": 2,
           "sector": "主板",
-          "chg": 12.17
-        },
-        {
-          "code": "sz003029",
-          "name": "吉大正元",
-          "streak": 2,
-          "sector": "主板",
-          "chg": 11.04
+          "chg": 9.98
         }
       ],
-      "count": 2,
+      "count": 1,
       "max_streak": 2
     },
-    "2026-12-30": {
+    "2026-12-10": {
       "stocks": [
         {
-          "code": "sh605255",
-          "name": "天普股份",
+          "code": "sz000555",
+          "name": "神州信息",
           "streak": 2,
           "sector": "主板",
-          "chg": 20.2
+          "chg": 10.06
         }
       ],
       "count": 1,
