@@ -1,6 +1,24 @@
 {
-  "update_time": "2027-01-01 15:23",
+  "update_time": "2027-01-01 15:50",
   "news": [
+    {
+      "time": "98789778",
+      "title": "SemiAnalysis专家预测：2027年Anthropic的估值有望轻松达到4.75万亿美元",
+      "content": "SemiAnalysis专家预测：2027年Anthropic的估值有望轻松达到4.75万亿美元",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnye4249487.shtml"
+    },
+    {
+      "time": "98789127",
+      "title": "PC内存价格连涨八个月后停止上涨",
+      "content": "PC内存价格连涨八个月后停止上涨",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnym5503832.shtml"
+    },
+    {
+      "time": "98788762",
+      "title": "大雪、强风扰乱日本航空与铁路出行",
+      "content": "大雪、强风扰乱日本航空与铁路出行",
+      "url": "https://finance.sina.com.cn/world/2027-01-01/doc-inkhcnye4238130.shtml"
+    },
     {
       "time": "98788030",
       "title": "莫德纳赢得关键专利诉讼，有望免除13亿美元赔偿，美银维持中性评级",
@@ -30,6 +48,12 @@
       "title": "美国30年期固定抵押贷款平均利率升至六周新高",
       "content": "美国30年期固定抵押贷款平均利率升至六周新高",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnyk0431527.shtml"
+    },
+    {
+      "time": "98787378",
+      "title": "战火、AI黑客以及大国科技博弈！2027年三大风险压顶美股，“美联储兜底”信仰恐遭颠覆",
+      "content": "战火、AI黑客以及大国科技博弈！2027年三大风险压顶美股，“美联储兜底”信仰恐遭颠覆",
+      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2027-01-01/doc-inkhcnyk0437090.shtml"
     },
     {
       "time": "98787286",
@@ -96,30 +120,6 @@
       "title": "美国联邦航空管理局与AI初创企业ASI达成协议，获最高10%股权认购权",
       "content": "美国联邦航空管理局与AI初创企业ASI达成协议，获最高10%股权认购权",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnym5476028.shtml"
-    },
-    {
-      "time": "98785920",
-      "title": "美元指数全年大涨9.3%，创逾十年来最佳年度表现",
-      "content": "美元指数全年大涨9.3%，创逾十年来最佳年度表现",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnyf9838533.shtml"
-    },
-    {
-      "time": "98785765",
-      "title": "英国错过2026年期限，无人驾驶出租车将于2027年登陆伦敦",
-      "content": "英国错过2026年期限，无人驾驶出租车将于2027年登陆伦敦",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnym5472827.shtml"
-    },
-    {
-      "time": "98785707",
-      "title": "英特尔任命新任首席会计官，提供价值600万美元的入职激励",
-      "content": "英特尔任命新任首席会计官，提供价值600万美元的入职激励",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnyf9836548.shtml"
-    },
-    {
-      "time": "98785571",
-      "title": "美股连续第四年上涨，标普500却遭遇85年来罕见的年末连跌",
-      "content": "美股连续第四年上涨，标普500却遭遇85年来罕见的年末连跌",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnyf9835000.shtml"
     }
   ],
   "analysis": [
@@ -134,6 +134,10 @@
     {
       "topic": "地缘政治",
       "comment": "关注潜在风险"
+    },
+    {
+      "topic": "资金面",
+      "comment": "市场情绪指标"
     },
     {
       "topic": "金融/券商",
